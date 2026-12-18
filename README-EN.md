@@ -18,7 +18,7 @@ ABSA-ELECTRA/
 │   ├── types.py               # Domain dataclasses and polarity label maps
 │   ├── config.py              # YAML configuration loader
 │   ├── data/                  # XML parsers, cleaning, offset repair, HF datasets
-│   ├── augmentation/          # CDA/ADA, elaboration, optional SegBot EDU segmenter
+│   ├── augmentation/          # CDA/ADA and elaboration data augmentation
 │   ├── models/                # baseline, birnn, and interactive_attention classifiers
 │   ├── training/              # Trainer loop, metrics, seed search
 │   ├── visualization/         # Attention heatmaps, bar charts, text highlights
@@ -34,10 +34,10 @@ Install the core package in editable mode with Python 3.10 or newer:
 pip install -e .
 ```
 
-Install optional extras when you need LLM augmentation, plotting, EDU segmentation, or test tools:
+Install optional extras when you need LLM augmentation, plotting, or test tools:
 
 ```bash
-pip install -e ".[aug,viz,edu,dev]"
+pip install -e ".[aug,viz,dev]"
 ```
 
 For LLM augmentation, copy `.env.example` to `.env` and fill in your credentials. Git ignores `.env`.
@@ -91,18 +91,6 @@ absa-augment elaborate \
 	--mode category \
 	--persona expert \
 	--cache data/interim/sample_mapping_acsa.json
-```
-
-### Optional SegBot EDU segmentation
-
-The external `segbot_tool` package and its pretrained weights are not stored in this repository. To run EDU segmentation, place `segbot_tool/` (including `models/trained_model.torchsave` and `models/all_vocabulary.pickle`) in the repository root and run:
-
-```bash
-absa-augment segment-edu \
-	--input data/raw/semeval14/laptop/Laptop_Train_v2.xml \
-	--output data/interim/laptop_edu.xml \
-	--mode term \
-	--segbot-dir segbot_tool
 ```
 
 ## Train and evaluate models

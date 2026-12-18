@@ -18,7 +18,7 @@ ABSA-ELECTRA/
 │   ├── types.py               # 领域数据结构与极性标签映射
 │   ├── config.py              # YAML 配置加载器
 │   ├── data/                  # XML 解析、清洗、偏移修复与 HF 数据集构建
-│   ├── augmentation/          # CDA/ADA、分号扩写与可选 SegBot EDU 切分
+│   ├── augmentation/          # CDA/ADA 与分号扩写数据增强
 │   ├── models/                # baseline、birnn 与 interactive_attention 分类器
 │   ├── training/              # 训练循环、评估指标与多种子搜索
 │   ├── visualization/         # 注意力热力图、柱状图与高亮文本绘图
@@ -34,10 +34,10 @@ ABSA-ELECTRA/
 pip install -e .
 ```
 
-如需运行 LLM 数据增强、注意力可视化、EDU 切分或本地测试，安装对应的可选依赖：
+如需运行 LLM 数据增强、注意力可视化或本地测试，安装对应的可选依赖：
 
 ```bash
-pip install -e ".[aug,viz,edu,dev]"
+pip install -e ".[aug,viz,dev]"
 ```
 
 运行 LLM 数据增强前，将 `.env.example` 复制为 `.env` 并填入自己的 API 配置。Git 会自动忽略 `.env` 文件。
@@ -91,18 +91,6 @@ absa-augment elaborate \
 	--mode category \
 	--persona expert \
 	--cache data/interim/sample_mapping_acsa.json
-```
-
-### 可选模块：SegBot EDU 切分
-
-外部 `segbot_tool` 代码与预训练权重不包含在本仓库内。如需使用 EDU 切分，请将 `segbot_tool/`（包含 `models/trained_model.torchsave` 和 `models/all_vocabulary.pickle`）放置到仓库根目录，然后执行：
-
-```bash
-absa-augment segment-edu \
-	--input data/raw/semeval14/laptop/Laptop_Train_v2.xml \
-	--output data/interim/laptop_edu.xml \
-	--mode term \
-	--segbot-dir segbot_tool
 ```
 
 ## 训练与评估模型

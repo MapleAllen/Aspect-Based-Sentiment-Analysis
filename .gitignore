@@ -56,6 +56,5 @@ visualizations/
 *.model
 *.torchsave
 
-# Generated interim augmentation artifacts & external SegBot weights
+# Generated interim augmentation artifacts
 data/interim/
-segbot_tool/

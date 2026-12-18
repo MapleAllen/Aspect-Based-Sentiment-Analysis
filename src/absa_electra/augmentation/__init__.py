@@ -1,4 +1,4 @@
-"""LLM-based data augmentation (CDA/ADA, elaboration) and optional EDU segmentation."""
+"""LLM-based data augmentation (CDA/ADA and elaboration)."""
 
 from absa_electra.augmentation.cda_ada import augment_cda_ada
 from absa_electra.augmentation.elaboration import PERSONA_PROMPTS, augment_elaboration

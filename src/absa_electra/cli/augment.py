@@ -1,4 +1,4 @@
-"""CLI for LLM data augmentation (CDA/ADA, elaboration) and optional EDU segmentation."""
+"""CLI for LLM data augmentation (CDA/ADA and elaboration)."""
 
 from __future__ import annotations
 
@@ -9,7 +9,6 @@ from collections.abc import Sequence
 from pathlib import Path
 
 from absa_electra.augmentation.cda_ada import augment_cda_ada
-from absa_electra.augmentation.edu_segmenter import SegBotSegmenter, segment_xml_sentences
 from absa_electra.augmentation.elaboration import PERSONA_PROMPTS, augment_elaboration
 from absa_electra.augmentation.llm_client import LLMClient, LLMSettings
 from absa_electra.data.parsers import parse_xml_samples, write_acsa_xml, write_atsa_xml
@@ -18,7 +17,7 @@ from absa_electra.data.parsers import parse_xml_samples, write_acsa_xml, write_a
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="absa-augment",
-        description="Run LLM data augmentation or optional SegBot EDU segmentation.",
+        description="Run LLM data augmentation (CDA/ADA or elaboration).",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
@@ -41,14 +40,6 @@ def build_parser() -> argparse.ArgumentParser:
     elab_p.add_argument("--max-concurrency", type=int, default=50)
     elab_p.add_argument("--base-url", type=str, default=None)
     elab_p.add_argument("--model", type=str, default=None)
-
-    edu_p = sub.add_parser("segment-edu", help="Segment XML sentences into EDUs using external SegBot.")
-    edu_p.add_argument("--input", type=Path, required=True)
-    edu_p.add_argument("--output", type=Path, required=True)
-    edu_p.add_argument("--mode", choices=["term", "category"], required=True)
-    edu_p.add_argument("--segbot-dir", type=Path, default=Path("segbot_tool"))
-    edu_p.add_argument("--model-path", type=Path, default=None)
-    edu_p.add_argument("--vocab-path", type=Path, default=None)
 
     return parser
 
@@ -101,12 +92,6 @@ def main(argv: Sequence[str] | None = None) -> int:
         if augmented:
             _write_samples(augmented, args.output, args.mode)
         print(f"Generated {len(augmented)} elaborated samples -> {args.output}")
-    elif args.command == "segment-edu":
-        model_path = args.model_path or (args.segbot_dir / "models" / "trained_model.torchsave")
-        vocab_path = args.vocab_path or (args.segbot_dir / "models" / "all_vocabulary.pickle")
-        segmenter = SegBotSegmenter(args.segbot_dir, model_path, vocab_path)
-        out = segment_xml_sentences(args.input, args.output, segmenter, mode=args.mode)
-        print(f"EDU-segmented XML written to {out}")
     return 0
 
 

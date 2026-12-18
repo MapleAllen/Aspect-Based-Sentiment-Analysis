@@ -29,16 +29,12 @@ viz = [
     "matplotlib>=3.8",
     "seaborn>=0.13",
 ]
-edu = [
-    "nltk>=3.8",
-    "tqdm>=4.66",
-]
 dev = [
     "pytest>=8.0",
     "ruff>=0.6",
 ]
 all = [
-    "absa-electra[aug,viz,edu,dev]",
+    "absa-electra[aug,viz,dev]",
 ]
 
 [project.scripts]

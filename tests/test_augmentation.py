@@ -1,4 +1,4 @@
-"""Unit tests for CDA/ADA, elaboration caching, LLM settings, and EDU XML annotation."""
+"""Unit tests for CDA/ADA, elaboration caching, and LLM settings."""
 
 from __future__ import annotations
 
@@ -6,12 +6,10 @@ import asyncio
 import os
 import tempfile
 import unittest
-import xml.etree.ElementTree as ET
 from pathlib import Path
 from unittest.mock import patch
 
 from absa_electra.augmentation.cda_ada import augment_cda_ada
-from absa_electra.augmentation.edu_segmenter import segment_xml_sentences
 from absa_electra.augmentation.elaboration import augment_elaboration
 from absa_electra.augmentation.llm_client import LLMSettings
 from absa_electra.types import ABSASample
@@ -25,11 +23,6 @@ class FakeChatClient:
     async def complete(self, prompt: str, **kwargs: object) -> str | None:
         self.calls += 1
         return self._responses.pop(0) if self._responses else None
-
-
-class FakeSegmenter:
-    def segment(self, text: str) -> list[str]:
-        return [part.strip() for part in text.split(",") if part.strip()]
 
 
 class TestAugmentation(unittest.TestCase):
@@ -84,23 +77,6 @@ class TestAugmentation(unittest.TestCase):
             second = asyncio.run(augment_elaboration([sample], client2, cache_path=cache_path))
             self.assertEqual(second, [])
             self.assertEqual(client2.calls, 0)
-
-    def test_edu_segmenter_annotates_xml(self) -> None:
-        xml_in = (
-            "<sentences><sentence id='1'><text>Great food, slow service.</text>"
-            "<aspectTerms><aspectTerm term='food' polarity='positive' from='6' to='10'/></aspectTerms>"
-            "</sentence></sentences>"
-        )
-        with tempfile.TemporaryDirectory() as tmp:
-            src = Path(tmp) / "in.xml"
-            dst = Path(tmp) / "out.xml"
-            src.write_text(xml_in, encoding="utf-8")
-
-            segment_xml_sentences(src, dst, FakeSegmenter(), mode="term")
-            root = ET.parse(dst).getroot()
-            edus = [e.text for e in root.findall("./sentence/edus/edu")]
-            self.assertEqual(edus, ["Great food", "slow service."])
-            self.assertEqual(len(root.findall("./sentence/aspectTerms/aspectTerm")), 1)
 
 
 if __name__ == "__main__":
