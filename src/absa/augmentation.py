@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Literal, Protocol
 
-from absa_electra.config import ABSASample, TaskMode
+from absa.config import ABSASample, TaskMode
 
 Strategy = Literal["CDA", "ADA", "CADA"]
 

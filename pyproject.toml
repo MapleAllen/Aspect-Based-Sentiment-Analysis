@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "absa-electra"
+name = "aspect-based-sentiment-analysis"
 version = "0.2.0"
-description = "Aspect-Based Sentiment Analysis (ATSA & ACSA) with ELECTRA, BiRNN, Interactive Attention, and LLM Data Augmentation"
+description = "Aspect-Based Sentiment Analysis (ATSA & ACSA) with pretrained Transformer encoders, BiRNN, Interactive Attention, and LLM Data Augmentation"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -34,15 +34,15 @@ dev = [
     "ruff>=0.6",
 ]
 all = [
-    "absa-electra[aug,viz,dev]",
+    "aspect-based-sentiment-analysis[aug,viz,dev]",
 ]
 
 [project.scripts]
-absa = "absa_electra.cli:main"
-absa-preprocess = "absa_electra.cli:preprocess_main"
-absa-augment = "absa_electra.cli:augment_main"
-absa-train = "absa_electra.cli:train_main"
-absa-visualize = "absa_electra.cli:visualize_main"
+absa = "absa.cli:main"
+absa-preprocess = "absa.cli:preprocess_main"
+absa-augment = "absa.cli:augment_main"
+absa-train = "absa.cli:train_main"
+absa-visualize = "absa.cli:visualize_main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

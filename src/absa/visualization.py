@@ -1,4 +1,4 @@
-"""Paper-ready attention visualizations directly using ElectraInteractiveAttentionModel."""
+"""Paper-ready attention visualizations directly using ABSAInteractiveAttentionModel."""
 
 from __future__ import annotations
 
@@ -7,8 +7,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from absa_electra.config import ID2LABEL
-from absa_electra.models import load_saved_model
+from absa.config import ID2LABEL
+from absa.models import load_saved_model
 
 SPECIAL_TOKENS: frozenset[str] = frozenset({"[CLS]", "[SEP]", "[PAD]"})
 

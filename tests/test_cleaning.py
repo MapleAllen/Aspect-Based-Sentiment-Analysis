@@ -7,7 +7,7 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from absa_electra.data import (
+from absa.data import (
     clean_atsa_xml,
     correct_aspect_offsets,
     parse_atsa_xml,

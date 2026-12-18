@@ -10,7 +10,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from absa_electra.config import LABEL2ID, VALID_POLARITIES, ABSASample, DatasetConfig, Polarity, TaskMode
+from absa.config import LABEL2ID, VALID_POLARITIES, ABSASample, DatasetConfig, Polarity, TaskMode
 
 
 @dataclass(frozen=True, slots=True)

@@ -10,9 +10,9 @@ from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any
 
-from absa_electra.config import ID2LABEL, DatasetConfig, ModelConfig, TrainingConfig
-from absa_electra.data import LoadedSplits, load_dataset_splits, to_hf_dataset
-from absa_electra.models import build_model, load_saved_model, save_model_config
+from absa.config import ID2LABEL, DatasetConfig, ModelConfig, TrainingConfig
+from absa.data import LoadedSplits, load_dataset_splits, to_hf_dataset
+from absa.models import build_model, load_saved_model, save_model_config
 
 
 @dataclass(frozen=True, slots=True)
@@ -122,12 +122,21 @@ def save_confusion_matrix_plot(true_labels: Any, predicted_labels: Any, output_p
     return output_path
 
 
+def _backbone_family(backbone: str) -> str:
+    lowered = backbone.lower()
+    for family in ("distilbert", "deberta", "roberta", "albert", "electra", "xlnet", "bert"):
+        if family in lowered:
+            return family
+    return lowered.replace("/", "_").replace("-", "_")
+
+
 def _model_slug(model_cfg: ModelConfig) -> str:
+    family = _backbone_family(model_cfg.backbone)
     if model_cfg.architecture == "baseline":
-        return "electra_baseline"
+        return f"{family}_baseline"
     if model_cfg.architecture == "birnn":
-        return f"electra_bi{model_cfg.rnn_type}"
-    return "electra_interactive_attention"
+        return f"{family}_bi{model_cfg.rnn_type}"
+    return f"{family}_interactive_attention"
 
 
 def _run_dir_name(model_cfg: ModelConfig, dataset_name: str, run_tag: str | None) -> str:

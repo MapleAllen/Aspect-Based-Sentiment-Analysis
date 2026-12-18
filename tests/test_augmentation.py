@@ -9,8 +9,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from absa_electra.augmentation import LLMSettings, augment_cda_ada, augment_elaboration
-from absa_electra.config import ABSASample
+from absa.augmentation import LLMSettings, augment_cda_ada, augment_elaboration
+from absa.config import ABSASample
 
 
 class FakeChatClient:

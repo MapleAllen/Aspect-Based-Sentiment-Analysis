@@ -1,6 +1,6 @@
-"""Aspect-Based Sentiment Analysis (ABSA) with ELECTRA."""
+"""Aspect-Based Sentiment Analysis (ABSA) package."""
 
-from absa_electra.config import (
+from absa.config import (
     ID2LABEL,
     LABEL2ID,
     ABSASample,

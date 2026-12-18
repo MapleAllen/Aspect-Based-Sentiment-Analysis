@@ -7,9 +7,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from absa_electra import cli
-from absa_electra.config import ModelConfig, find_repo_root, load_dataset_configs, load_training_bundle
-from absa_electra.visualization import clean_token, filter_tokens_and_weights, normalize_weights
+from absa import cli
+from absa.config import ModelConfig, find_repo_root, load_dataset_configs, load_training_bundle
+from absa.trainer import _model_slug
+from absa.visualization import clean_token, filter_tokens_and_weights, normalize_weights
 
 
 class TestConfigCliAndHygiene(unittest.TestCase):
@@ -56,6 +57,17 @@ class TestConfigCliAndHygiene(unittest.TestCase):
         self.assertTrue((self.root / "model" / "README.md").is_file())
         for backbone in ("albert", "bert", "deberta", "distilbert", "electra", "roberta", "xlnet"):
             self.assertTrue((self.root / "model" / backbone / ".gitkeep").is_file())
+
+        self.assertEqual(_model_slug(ModelConfig(architecture="baseline", backbone="bert-base-uncased")), "bert_baseline")
+        self.assertEqual(_model_slug(ModelConfig(architecture="baseline", backbone="roberta-base")), "roberta_baseline")
+        self.assertEqual(
+            _model_slug(ModelConfig(architecture="birnn", backbone="google/electra-base-discriminator", rnn_type="gru")),
+            "electra_bigru",
+        )
+        self.assertEqual(
+            _model_slug(ModelConfig(architecture="interactive_attention", backbone="microsoft/deberta-v3-base")),
+            "deberta_interactive_attention",
+        )
 
     def test_cli_parsers_and_preprocess_end_to_end(self) -> None:
         for builder in (

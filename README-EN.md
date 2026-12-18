@@ -1,13 +1,13 @@
-# ABSA-ELECTRA
+# Aspect-Based Sentiment Analysis (ABSA)
 
 [中文](README.md) | English
 
-Aspect-Based Sentiment Analysis (ATSA and ACSA) using ELECTRA encoders, bidirectional RNNs, interactive attention, and LLM data augmentation.
+Aspect-Based Sentiment Analysis (ATSA and ACSA) using pretrained Transformer encoders (ELECTRA, BERT, RoBERTa, DeBERTa, and others), bidirectional RNNs, interactive attention, and LLM data augmentation.
 
 ## Repository layout
 
 ```text
-ABSA-ELECTRA/
+aspect-based-sentiment-analysis/
 ├── configs/
 │   ├── datasets.yaml                        # SemEval14 and MAMS dataset presets
 │   ├── training.yaml                        # Default training hyperparameters
@@ -36,7 +36,7 @@ ABSA-ELECTRA/
 │   │   ├── electra_bigru/
 │   │   └── electra_interactive_attention/
 │   └── visualizations/                      # Attention figure output placeholder
-├── src/absa_electra/
+├── src/absa/
 │   ├── __init__.py                          # Public package exports
 │   ├── config.py                            # Domain dataclasses and YAML loaders
 │   ├── data.py                              # XML parsing, cleaning, offset repair, splits, HF datasets
@@ -137,7 +137,7 @@ absa-train \
 	--seed 42
 ```
 
-Pass `--include-augmented` to include the augmented XML files listed in `configs/datasets.yaml`, or pass `--search-seed --target-acc 0.82` to run multi-seed search. All commands are also exposed under the single `absa` entrypoint (for example `absa train ...` or `PYTHONPATH=src python3 -m absa_electra.cli train ...`).
+Pass `--include-augmented` to include the augmented XML files listed in `configs/datasets.yaml`, or pass `--search-seed --target-acc 0.82` to run multi-seed search. All commands are also exposed under the single `absa` entrypoint (for example `absa train ...` or `PYTHONPATH=src python3 -m absa.cli train ...`).
 
 ## Visualize attention weights
 

@@ -7,8 +7,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from absa_electra.config import ABSASample, find_repo_root, load_dataset_configs
-from absa_electra.data import (
+from absa.config import ABSASample, find_repo_root, load_dataset_configs
+from absa.data import (
     escape_xml_text,
     parse_acsa_xml,
     parse_atsa_xml,

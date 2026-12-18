@@ -1,13 +1,13 @@
-# ABSA-ELECTRA
+# Aspect-Based Sentiment Analysis (ABSA)
 
 中文 | [English](README-EN.md)
 
-基于 ELECTRA、双向 RNN、交互注意力机制与大语言模型数据增强的方面级情感分析项目，支持方面词情感分析（ATSA）与方面类别情感分析（ACSA）。
+基于预训练 Transformer 编码器（ELECTRA、BERT、RoBERTa、DeBERTa 等）、双向 RNN、交互注意力机制与大语言模型数据增强的方面级情感分析项目，支持方面词情感分析（ATSA）与方面类别情感分析（ACSA）。
 
 ## 仓库结构
 
 ```text
-ABSA-ELECTRA/
+aspect-based-sentiment-analysis/
 ├── configs/
 │   ├── datasets.yaml                        # SemEval14 与 MAMS 数据集预设
 │   ├── training.yaml                        # 默认训练超参数
@@ -36,7 +36,7 @@ ABSA-ELECTRA/
 │   │   ├── electra_bigru/
 │   │   └── electra_interactive_attention/
 │   └── visualizations/                      # 注意力可视化输出目录占位
-├── src/absa_electra/
+├── src/absa/
 │   ├── __init__.py                          # 包出口
 │   ├── config.py                            # 领域数据结构与 YAML 配置加载
 │   ├── data.py                              # XML 解析、清洗、偏移修复、切分与 HF Dataset
@@ -142,7 +142,7 @@ absa-train \
 - `--include-augmented`：将 `configs/datasets.yaml` 中的增强训练文件并入训练集。
 - `--search-seed --target-acc 0.82`：自动遍历随机种子，直到达到目标准确率或最大尝试次数。
 
-所有入口也可以通过统一主命令调用，例如 `absa train ...` 或 `PYTHONPATH=src python3 -m absa_electra.cli train ...`。
+所有入口也可以通过统一主命令调用，例如 `absa train ...` 或 `PYTHONPATH=src python3 -m absa.cli train ...`。
 
 ## 注意力权重可视化
 

@@ -1,4 +1,4 @@
-"""ELECTRA ABSA model architectures (baseline, BiRNN, interactive attention) and checkpoint I/O."""
+"""ABSA model architectures (baseline, BiRNN, interactive attention) and checkpoint I/O."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from absa_electra.config import ID2LABEL, LABEL2ID, ModelConfig
+from absa.config import ID2LABEL, LABEL2ID, ModelConfig
 
 
 def _build_bidirectional_rnn(
@@ -66,14 +66,14 @@ def _define_custom_models() -> tuple[type[Any], type[Any], type[Any]]:
             pooled = torch.sum(self.dropout(raw_weights).unsqueeze(-1) * context_hidden_states, dim=1)
             return (pooled, raw_weights) if return_weights else pooled
 
-    class ElectraBiRNNModel(nn.Module):
-        """ABSA classifier combining ELECTRA [CLS] output with mean-pooled BiRNN features."""
+    class ABSABiRNNModel(nn.Module):
+        """ABSA classifier combining encoder [CLS] output with mean-pooled BiRNN features."""
 
         def __init__(self, config: ModelConfig) -> None:
             super().__init__()
             self.model_config = config
-            self.electra = AutoModel.from_pretrained(config.backbone)
-            encoder_dim = self.electra.config.hidden_size
+            self.encoder = AutoModel.from_pretrained(config.backbone)
+            encoder_dim = self.encoder.config.hidden_size
             self.rnn = _build_bidirectional_rnn(
                 encoder_dim,
                 rnn_type=config.rnn_type,
@@ -91,11 +91,13 @@ def _define_custom_models() -> tuple[type[Any], type[Any], type[Any]]:
             token_type_ids: torch.Tensor | None = None,
             labels: torch.Tensor | None = None,
         ) -> tuple[torch.Tensor, ...]:
-            sequence_output = self.electra(
-                input_ids=input_ids,
-                attention_mask=attention_mask,
-                token_type_ids=token_type_ids,
-            ).last_hidden_state
+            encoder_kwargs: dict[str, Any] = {
+                "input_ids": input_ids,
+                "attention_mask": attention_mask,
+            }
+            if token_type_ids is not None and getattr(self.encoder.config, "type_vocab_size", 0) > 1:
+                encoder_kwargs["token_type_ids"] = token_type_ids
+            sequence_output = self.encoder(**encoder_kwargs).last_hidden_state
             cls_output = sequence_output[:, 0, :]
             rnn_output, _ = self.rnn(sequence_output)
             combined = torch.cat((cls_output, torch.mean(rnn_output, dim=1)), dim=1)
@@ -104,14 +106,14 @@ def _define_custom_models() -> tuple[type[Any], type[Any], type[Any]]:
                 return (F.cross_entropy(logits, labels), logits)
             return (logits,)
 
-    class ElectraInteractiveAttentionModel(nn.Module):
-        """ABSA classifier with ELECTRA, BiRNN, and aspect-context interactive attention."""
+    class ABSAInteractiveAttentionModel(nn.Module):
+        """ABSA classifier with Transformer encoder, BiRNN, and interactive attention."""
 
         def __init__(self, config: ModelConfig) -> None:
             super().__init__()
             self.model_config = config
-            self.electra = AutoModel.from_pretrained(config.backbone)
-            encoder_dim = self.electra.config.hidden_size
+            self.encoder = AutoModel.from_pretrained(config.backbone)
+            encoder_dim = self.encoder.config.hidden_size
             rnn_output_dim = config.hidden_size * 2
 
             self.rnn = _build_bidirectional_rnn(
@@ -146,11 +148,13 @@ def _define_custom_models() -> tuple[type[Any], type[Any], type[Any]]:
             if token_type_ids is None:
                 raise ValueError("token_type_ids is required to separate context (0) and aspect (1).")
 
-            sequence_output = self.electra(
-                input_ids=input_ids,
-                attention_mask=attention_mask,
-                token_type_ids=token_type_ids,
-            ).last_hidden_state
+            encoder_kwargs: dict[str, Any] = {
+                "input_ids": input_ids,
+                "attention_mask": attention_mask,
+            }
+            if getattr(self.encoder.config, "type_vocab_size", 0) > 1:
+                encoder_kwargs["token_type_ids"] = token_type_ids
+            sequence_output = self.encoder(**encoder_kwargs).last_hidden_state
             cls_output = sequence_output[:, 0, :]
             rnn_output, _ = self.rnn(sequence_output)
 
@@ -181,7 +185,7 @@ def _define_custom_models() -> tuple[type[Any], type[Any], type[Any]]:
                 return (F.cross_entropy(logits, labels), logits)
             return (logits,)
 
-    return InteractiveAttention, ElectraBiRNNModel, ElectraInteractiveAttentionModel
+    return InteractiveAttention, ABSABiRNNModel, ABSAInteractiveAttentionModel
 
 
 def build_model(config: ModelConfig) -> Any:
@@ -204,7 +208,7 @@ def build_model(config: ModelConfig) -> Any:
     else:
         raise ValueError(f"Unsupported architecture: {config.architecture!r}")
 
-    model.config = model.electra.config
+    model.config = model.encoder.config
     model.config.num_labels = config.num_labels
     model.config.id2label = dict(ID2LABEL)
     model.config.label2id = dict(LABEL2ID)

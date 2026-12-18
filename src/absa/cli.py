@@ -1,4 +1,4 @@
-"""Unified command-line entrypoints for ABSA-ELECTRA."""
+"""Unified command-line entrypoints for ABSA."""
 
 from __future__ import annotations
 
@@ -9,15 +9,15 @@ from collections.abc import Sequence
 from dataclasses import replace
 from pathlib import Path
 
-from absa_electra.augmentation import (
+from absa.augmentation import (
     PERSONA_PROMPTS,
     LLMClient,
     LLMSettings,
     augment_cda_ada,
     augment_elaboration,
 )
-from absa_electra.config import load_dataset_configs, load_training_bundle
-from absa_electra.data import (
+from absa.config import load_dataset_configs, load_training_bundle
+from absa.data import (
     clean_atsa_xml,
     correct_aspect_offsets,
     parse_xml_samples,
@@ -26,8 +26,8 @@ from absa_electra.data import (
     write_acsa_xml,
     write_atsa_xml,
 )
-from absa_electra.trainer import search_best_seed, train_and_evaluate
-from absa_electra.visualization import visualize_checkpoint
+from absa.trainer import search_best_seed, train_and_evaluate
+from absa.visualization import visualize_checkpoint
 
 
 def build_preprocess_parser() -> argparse.ArgumentParser:
@@ -92,7 +92,7 @@ def build_augment_parser() -> argparse.ArgumentParser:
 def build_train_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="absa-train",
-        description="Train and evaluate an ABSA ELECTRA classifier.",
+        description="Train and evaluate an ABSA classifier.",
     )
     parser.add_argument("--experiment", type=str, required=True, help="Dataset preset key in configs/datasets.yaml.")
     parser.add_argument(
