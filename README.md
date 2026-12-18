@@ -19,6 +19,15 @@ ABSA-ELECTRA/
 ├── data/
 │   ├── raw/                                 # 原始 SemEval14 与 MAMS XML 数据
 │   └── processed/                           # 清洗、切分与 LLM 增强后的 XML 数据
+├── model/                                   # 对比实验预训练编码器占位目录（权重不入 Git）
+│   ├── README.md
+│   ├── albert/
+│   ├── bert/
+│   ├── deberta/
+│   ├── distilbert/
+│   ├── electra/
+│   ├── roberta/
+│   └── xlnet/
 ├── outputs/
 │   ├── README.md                            # 权重与图表产出说明
 │   ├── checkpoints/                         # 各实验模型权重占位目录（权重不入 Git）
@@ -47,6 +56,8 @@ ABSA-ELECTRA/
 | ELECTRA + BiLSTM | `configs/experiments/electra_bilstm.yaml` | `outputs/checkpoints/electra_bilstm/` | ELECTRA 拼接双向 LSTM 全局平均池化 |
 | ELECTRA + BiGRU | `configs/experiments/electra_bigru.yaml` | `outputs/checkpoints/electra_bigru/` | ELECTRA 拼接双向 GRU 全局平均池化 |
 | ELECTRA + BiLSTM + Interactive Attention | `configs/experiments/electra_interactive_attention.yaml` | `outputs/checkpoints/electra_interactive_attention/` | 双向交互注意力主模型，支持注意力可视化 |
+
+对比过的预训练编码器占位目录位于 [model/](model/README.md)（包含 `bert`、`electra`、`roberta`、`deberta`、`distilbert`、`albert`、`xlnet`）。
 
 ## 安装环境
 

@@ -19,6 +19,15 @@ ABSA-ELECTRA/
 ├── data/
 │   ├── raw/                                 # Unmodified SemEval14 and MAMS XML files
 │   └── processed/                           # Cleaned, split, and LLM-augmented XML files
+├── model/                                   # Pretrained backbone placeholders (weights git-ignored)
+│   ├── README.md
+│   ├── albert/
+│   ├── bert/
+│   ├── deberta/
+│   ├── distilbert/
+│   ├── electra/
+│   ├── roberta/
+│   └── xlnet/
 ├── outputs/
 │   ├── README.md                            # Checkpoint and figure layout notes
 │   ├── checkpoints/                         # Per-model checkpoint placeholders (weights git-ignored)
@@ -47,6 +56,8 @@ ABSA-ELECTRA/
 | ELECTRA + BiLSTM | `configs/experiments/electra_bilstm.yaml` | `outputs/checkpoints/electra_bilstm/` | ELECTRA `[CLS]` + mean-pooled BiLSTM |
 | ELECTRA + BiGRU | `configs/experiments/electra_bigru.yaml` | `outputs/checkpoints/electra_bigru/` | ELECTRA `[CLS]` + mean-pooled BiGRU |
 | ELECTRA + BiLSTM + Interactive Attention | `configs/experiments/electra_interactive_attention.yaml` | `outputs/checkpoints/electra_interactive_attention/` | Proposed bidirectional interactive attention model |
+
+Pretrained backbone placeholders for comparison experiments live under [model/](model/README.md) (`bert`, `electra`, `roberta`, `deberta`, `distilbert`, `albert`, `xlnet`).
 
 ## Installation
 

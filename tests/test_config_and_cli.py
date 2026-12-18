@@ -53,6 +53,9 @@ class TestConfigCliAndHygiene(unittest.TestCase):
             self.assertTrue((self.root / "outputs" / "checkpoints" / slug / ".gitkeep").is_file())
 
         self.assertTrue((self.root / "outputs" / "README.md").is_file())
+        self.assertTrue((self.root / "model" / "README.md").is_file())
+        for backbone in ("albert", "bert", "deberta", "distilbert", "electra", "roberta", "xlnet"):
+            self.assertTrue((self.root / "model" / backbone / ".gitkeep").is_file())
 
     def test_cli_parsers_and_preprocess_end_to_end(self) -> None:
         for builder in (
