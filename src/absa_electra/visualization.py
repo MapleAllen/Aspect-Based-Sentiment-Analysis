@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
+from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Sequence
+from typing import Any
 
+from absa_electra.config import ID2LABEL
 from absa_electra.models import load_saved_model
-from absa_electra.types import ID2LABEL
 
 SPECIAL_TOKENS: frozenset[str] = frozenset({"[CLS]", "[SEP]", "[PAD]"})
 
@@ -48,8 +49,7 @@ def normalize_weights(weights: Sequence[float]) -> list[float]:
     """Min-max normalize attention weights into [0, 1], safe on constant arrays."""
     if not weights:
         return []
-    low = min(weights)
-    high = max(weights)
+    low, high = min(weights), max(weights)
     span = high - low
     if span <= 0.0:
         return [0.0 for _ in weights]
@@ -201,8 +201,7 @@ def plot_attention_text(
     cmap = plt.cm.YlOrRd
     aspect_tokens = set(example.aspect.lower().split())
 
-    x_pos = 0.05
-    y_pos = 0.5
+    x_pos, y_pos = 0.05, 0.5
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
 
@@ -236,7 +235,16 @@ def plot_attention_text(
     sm.set_array([])
     cbar = plt.colorbar(sm, ax=ax, orientation="horizontal", pad=0.05, aspect=30, shrink=0.6)
     cbar.set_label("Attention Weight", fontweight="bold")
-    ax.text(0.5, 0.05, "Blue border indicates aspect term", ha="center", va="bottom", fontsize=9, style="italic", transform=ax.transAxes)
+    ax.text(
+        0.5,
+        0.05,
+        "Blue border indicates aspect term",
+        ha="center",
+        va="bottom",
+        fontsize=9,
+        style="italic",
+        transform=ax.transAxes,
+    )
     plt.tight_layout()
     _save_pdf_and_png(fig, save_path)
     return save_path
@@ -325,15 +333,11 @@ def visualize_checkpoint(
             logits, weights = model(**encoded, return_attention=True)
 
         pred_idx = int(torch.argmax(logits, dim=1).item())
-        predicted_label = ID2LABEL[pred_idx].upper()
-        tokens = tokenizer.convert_ids_to_tokens(encoded["input_ids"].squeeze(0).cpu().tolist())
-        weight_list = weights.squeeze(0).cpu().tolist()
-
         example = AttentionExample(
-            tokens=tokens,
-            weights=weight_list,
+            tokens=tokenizer.convert_ids_to_tokens(encoded["input_ids"].squeeze(0).cpu().tolist()),
+            weights=weights.squeeze(0).cpu().tolist(),
             aspect=aspect,
-            predicted_label=predicted_label,
+            predicted_label=ID2LABEL[pred_idx].upper(),
         )
         results.append(example)
 

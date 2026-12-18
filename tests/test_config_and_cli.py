@@ -1,4 +1,4 @@
-"""Tests for YAML configs, CLI entrypoints, visualization helpers, and repo hygiene."""
+"""Tests for YAML configs, experiment presets, CLI entrypoints, visualization, and repo hygiene."""
 
 from __future__ import annotations
 
@@ -7,17 +7,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from absa_electra.cli import augment as cli_augment
-from absa_electra.cli import preprocess as cli_preprocess
-from absa_electra.cli import train as cli_train
-from absa_electra.cli import visualize as cli_visualize
-from absa_electra.config import find_repo_root, load_dataset_configs, load_training_bundle
-from absa_electra.types import ModelConfig
-from absa_electra.visualization.attention import (
-    clean_token,
-    filter_tokens_and_weights,
-    normalize_weights,
-)
+from absa_electra import cli
+from absa_electra.config import ModelConfig, find_repo_root, load_dataset_configs, load_training_bundle
+from absa_electra.visualization import clean_token, filter_tokens_and_weights, normalize_weights
 
 
 class TestConfigCliAndHygiene(unittest.TestCase):
@@ -43,21 +35,37 @@ class TestConfigCliAndHygiene(unittest.TestCase):
             if cfg.primary_train_file_for_val_split is not None:
                 self.assertTrue(cfg.primary_train_file_for_val_split.is_file())
 
-    def test_training_bundle_and_model_config_roundtrip(self) -> None:
-        model_cfg, train_cfg = load_training_bundle(repo_root=self.root)
-        self.assertEqual(model_cfg.architecture, "interactive_attention")
-        self.assertEqual(model_cfg.backbone, "google/electra-base-discriminator")
-        self.assertEqual(train_cfg.max_length, 128)
-        self.assertEqual(ModelConfig.from_dict(model_cfg.to_dict()), model_cfg)
+    def test_experiment_presets_and_checkpoint_placeholders(self) -> None:
+        expected = {
+            "electra_baseline": ("baseline", "lstm"),
+            "electra_bilstm": ("birnn", "lstm"),
+            "electra_bigru": ("birnn", "gru"),
+            "electra_interactive_attention": ("interactive_attention", "lstm"),
+        }
+        for slug, (arch, rnn_type) in expected.items():
+            cfg_path = self.root / "configs" / "experiments" / f"{slug}.yaml"
+            self.assertTrue(cfg_path.is_file(), f"Missing experiment config: {cfg_path}")
+            model_cfg, train_cfg = load_training_bundle(cfg_path, repo_root=self.root)
+            self.assertEqual(model_cfg.architecture, arch)
+            self.assertEqual(model_cfg.rnn_type, rnn_type)
+            self.assertEqual(train_cfg.max_length, 128)
+            self.assertEqual(ModelConfig.from_dict(model_cfg.to_dict()), model_cfg)
+            self.assertTrue((self.root / "outputs" / "checkpoints" / slug / ".gitkeep").is_file())
+
+        self.assertTrue((self.root / "outputs" / "README.md").is_file())
 
     def test_cli_parsers_and_preprocess_end_to_end(self) -> None:
-        for module in (cli_preprocess, cli_augment, cli_train, cli_visualize):
-            parser = module.build_parser()
-            self.assertIsNotNone(parser.format_help())
+        for builder in (
+            cli.build_preprocess_parser,
+            cli.build_augment_parser,
+            cli.build_train_parser,
+            cli.build_visualize_parser,
+        ):
+            self.assertIsNotNone(builder().format_help())
 
         with tempfile.TemporaryDirectory() as tmp:
             cleaned = Path(tmp) / "cleaned.xml"
-            rc = cli_preprocess.main(
+            rc = cli.preprocess_main(
                 [
                     "clean",
                     "--input",
@@ -77,8 +85,7 @@ class TestConfigCliAndHygiene(unittest.TestCase):
             [0.1, 0.2, 0.4, 0.6, 0.0],
         )
         self.assertEqual(tokens, ["great", "est", "food"])
-        norm = normalize_weights(weights)
-        for got, expected in zip(norm, [0.0, 0.5, 1.0]):
+        for got, expected in zip(normalize_weights(weights), [0.0, 0.5, 1.0]):
             self.assertAlmostEqual(got, expected, places=9)
         self.assertEqual(normalize_weights([0.5, 0.5]), [0.0, 0.0])
 

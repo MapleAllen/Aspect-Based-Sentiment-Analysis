@@ -7,8 +7,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from absa_electra.config import find_repo_root, load_dataset_configs
-from absa_electra.data.parsers import (
+from absa_electra.config import ABSASample, find_repo_root, load_dataset_configs
+from absa_electra.data import (
     escape_xml_text,
     parse_acsa_xml,
     parse_atsa_xml,
@@ -17,7 +17,6 @@ from absa_electra.data.parsers import (
     write_acsa_xml,
     write_atsa_xml,
 )
-from absa_electra.types import ABSASample
 
 
 class TestDatasetCharacterization(unittest.TestCase):

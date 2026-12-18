@@ -37,14 +37,18 @@ Thumbs.db
 htmlcov/
 .ruff_cache/
 
-# Outputs, logs, and checkpoints
+# Outputs, logs, and checkpoints (keep directory placeholders and outputs/README.md)
 logs/
-outputs/
 results/
 runs/
 checkpoints/
 fine_tuned_model/
 visualizations/
+outputs/**
+!outputs/
+!outputs/**/
+!outputs/README.md
+!outputs/**/.gitkeep
 *.log
 *.sqlite3
 *.pt

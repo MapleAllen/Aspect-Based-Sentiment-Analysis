@@ -1,6 +1,6 @@
 """Aspect-Based Sentiment Analysis (ABSA) with ELECTRA."""
 
-from absa_electra.types import (
+from absa_electra.config import (
     ID2LABEL,
     LABEL2ID,
     ABSASample,
@@ -11,6 +11,9 @@ from absa_electra.types import (
     RNNType,
     TaskMode,
     TrainingConfig,
+    find_repo_root,
+    load_dataset_configs,
+    load_training_bundle,
 )
 
 __all__ = [
@@ -24,4 +27,7 @@ __all__ = [
     "RNNType",
     "TaskMode",
     "TrainingConfig",
+    "find_repo_root",
+    "load_dataset_configs",
+    "load_training_bundle",
 ]

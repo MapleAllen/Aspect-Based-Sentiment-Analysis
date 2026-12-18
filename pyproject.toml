@@ -38,10 +38,11 @@ all = [
 ]
 
 [project.scripts]
-absa-preprocess = "absa_electra.cli.preprocess:main"
-absa-augment = "absa_electra.cli.augment:main"
-absa-train = "absa_electra.cli.train:main"
-absa-visualize = "absa_electra.cli.visualize:main"
+absa = "absa_electra.cli:main"
+absa-preprocess = "absa_electra.cli:preprocess_main"
+absa-augment = "absa_electra.cli:augment_main"
+absa-train = "absa_electra.cli:train_main"
+absa-visualize = "absa_electra.cli:visualize_main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

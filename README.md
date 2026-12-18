@@ -9,22 +9,44 @@
 ```text
 ABSA-ELECTRA/
 ├── configs/
-│   ├── datasets.yaml          # SemEval14 与 MAMS 数据集预设
-│   └── training.yaml          # 默认模型与训练超参数
+│   ├── datasets.yaml                        # SemEval14 与 MAMS 数据集预设
+│   ├── training.yaml                        # 默认训练超参数
+│   └── experiments/                         # 对比模型配置预设
+│       ├── electra_baseline.yaml
+│       ├── electra_bilstm.yaml
+│       ├── electra_bigru.yaml
+│       └── electra_interactive_attention.yaml
 ├── data/
-│   ├── raw/                   # 原始 SemEval14 与 MAMS XML 数据
-│   └── processed/             # 清洗、切分与 LLM 增强后的 XML 数据
+│   ├── raw/                                 # 原始 SemEval14 与 MAMS XML 数据
+│   └── processed/                           # 清洗、切分与 LLM 增强后的 XML 数据
+├── outputs/
+│   ├── README.md                            # 权重与图表产出说明
+│   ├── checkpoints/                         # 各实验模型权重占位目录（权重不入 Git）
+│   │   ├── electra_baseline/
+│   │   ├── electra_bilstm/
+│   │   ├── electra_bigru/
+│   │   └── electra_interactive_attention/
+│   └── visualizations/                      # 注意力可视化输出目录占位
 ├── src/absa_electra/
-│   ├── types.py               # 领域数据结构与极性标签映射
-│   ├── config.py              # YAML 配置加载器
-│   ├── data/                  # XML 解析、清洗、偏移修复与 HF 数据集构建
-│   ├── augmentation/          # CDA/ADA 与分号扩写数据增强
-│   ├── models/                # baseline、birnn 与 interactive_attention 分类器
-│   ├── training/              # 训练循环、评估指标与多种子搜索
-│   ├── visualization/         # 注意力热力图、柱状图与高亮文本绘图
-│   └── cli/                   # 命令行入口
-└── tests/                     # 单元测试与数据集基线测试
+│   ├── __init__.py                          # 包出口
+│   ├── config.py                            # 领域数据结构与 YAML 配置加载
+│   ├── data.py                              # XML 解析、清洗、偏移修复、切分与 HF Dataset
+│   ├── augmentation.py                      # LLM 客户端、CDA/ADA 与分号扩写增强
+│   ├── models.py                            # Baseline / BiRNN / InteractiveAttention 与权重存取
+│   ├── trainer.py                           # 随机种子、指标计算、训练评估与种子搜索
+│   ├── visualization.py                     # 注意力热力图、柱状图与高亮文本绘图
+│   └── cli.py                               # 统一命令行入口
+└── tests/                                   # 单元测试与数据集基线测试
 ```
+
+## 对比模型与实验占位
+
+| 模型架构 | 配置文件 | 权重占位目录 | 说明 |
+| :--- | :--- | :--- | :--- |
+| ELECTRA Baseline | `configs/experiments/electra_baseline.yaml` | `outputs/checkpoints/electra_baseline/` | ELECTRA 序列分类基线 |
+| ELECTRA + BiLSTM | `configs/experiments/electra_bilstm.yaml` | `outputs/checkpoints/electra_bilstm/` | ELECTRA 拼接双向 LSTM 全局平均池化 |
+| ELECTRA + BiGRU | `configs/experiments/electra_bigru.yaml` | `outputs/checkpoints/electra_bigru/` | ELECTRA 拼接双向 GRU 全局平均池化 |
+| ELECTRA + BiLSTM + Interactive Attention | `configs/experiments/electra_interactive_attention.yaml` | `outputs/checkpoints/electra_interactive_attention/` | 双向交互注意力主模型，支持注意力可视化 |
 
 ## 安装环境
 
@@ -95,20 +117,21 @@ absa-augment elaborate \
 
 ## 训练与评估模型
 
-使用 `configs/datasets.yaml` 中定义的任意数据集预设进行训练和评估（可选：`semeval14_laptop`、`semeval14_restaurant_atsa`、`semeval14_restaurant_acsa`、`mams_atsa`、`mams_acsa`）：
+通过 `--config` 指定对比模型配置，通过 `--experiment` 指定 `configs/datasets.yaml` 中的数据集预设（可选：`semeval14_laptop`、`semeval14_restaurant_atsa`、`semeval14_restaurant_acsa`、`mams_atsa`、`mams_acsa`）：
 
 ```bash
 absa-train \
+	--config configs/experiments/electra_interactive_attention.yaml \
 	--experiment semeval14_laptop \
-	--arch interactive_attention \
-	--rnn-type lstm \
 	--seed 42
 ```
 
 常用参数说明：
-- `--arch`：选择模型结构，支持 `baseline`、`birnn` 和 `interactive_attention`。
+- `--config`：加载指定模型实验配置（如 `electra_baseline.yaml`、`electra_bilstm.yaml`、`electra_bigru.yaml`）。
 - `--include-augmented`：将 `configs/datasets.yaml` 中的增强训练文件并入训练集。
 - `--search-seed --target-acc 0.82`：自动遍历随机种子，直到达到目标准确率或最大尝试次数。
+
+所有入口也可以通过统一主命令调用，例如 `absa train ...` 或 `PYTHONPATH=src python3 -m absa_electra.cli train ...`。
 
 ## 注意力权重可视化
 
@@ -116,7 +139,7 @@ absa-train \
 
 ```bash
 absa-visualize \
-	--checkpoint outputs/checkpoints/google_electra-base-discriminator_interactive_attention_mams_atsa \
+	--checkpoint outputs/checkpoints/electra_interactive_attention/mams_atsa \
 	--text "The food was delicious, but the service was slow." \
 	--aspects food service \
 	--output-dir outputs/visualizations

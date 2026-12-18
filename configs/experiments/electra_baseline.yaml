@@ -1,0 +1,17 @@
+# Baseline: ELECTRA sequence classification head.
+
+model:
+  architecture: baseline
+  backbone: google/electra-base-discriminator
+  num_labels: 3
+
+training:
+  seed: 42
+  num_train_epochs: 50
+  learning_rate: 2.0e-5
+  train_batch_size: 16
+  eval_batch_size: 16
+  max_length: 128
+  early_stopping_patience: 5
+  fp16: false
+  output_root: outputs

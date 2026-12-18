@@ -9,10 +9,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from absa_electra.augmentation.cda_ada import augment_cda_ada
-from absa_electra.augmentation.elaboration import augment_elaboration
-from absa_electra.augmentation.llm_client import LLMSettings
-from absa_electra.types import ABSASample
+from absa_electra.augmentation import LLMSettings, augment_cda_ada, augment_elaboration
+from absa_electra.config import ABSASample
 
 
 class FakeChatClient:
@@ -72,7 +70,6 @@ class TestAugmentation(unittest.TestCase):
             self.assertEqual(client1.calls, 1)
             self.assertIn("the staff is very attentive.", first[0].text)
 
-            # Second run with same cache skips already-processed sample.
             client2 = FakeChatClient(["should not be called"])
             second = asyncio.run(augment_elaboration([sample], client2, cache_path=cache_path))
             self.assertEqual(second, [])

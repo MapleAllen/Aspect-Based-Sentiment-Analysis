@@ -7,12 +7,12 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from absa_electra.data.cleaning import (
+from absa_electra.data import (
     clean_atsa_xml,
     correct_aspect_offsets,
+    parse_atsa_xml,
     split_xml_file,
 )
-from absa_electra.data.parsers import parse_atsa_xml
 
 SAMPLE_XML = """<?xml version="1.0" encoding="utf-8"?>
 <sentences>

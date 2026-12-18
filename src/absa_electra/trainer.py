@@ -1,17 +1,18 @@
-"""Unified training, evaluation, and seed-search workflows."""
+"""Training loop, evaluation metrics, reproducibility helpers, and seed search."""
 
 from __future__ import annotations
 
+import gc
+import random
 import shutil
 import time
 from dataclasses import dataclass, replace
 from pathlib import Path
+from typing import Any
 
-from absa_electra.data.dataset import LoadedSplits, load_dataset_splits, to_hf_dataset
+from absa_electra.config import ID2LABEL, DatasetConfig, ModelConfig, TrainingConfig
+from absa_electra.data import LoadedSplits, load_dataset_splits, to_hf_dataset
 from absa_electra.models import build_model, load_saved_model, save_model_config
-from absa_electra.training.metrics import compute_metrics, save_confusion_matrix_plot
-from absa_electra.training.seed import cleanup_gpu, set_seed
-from absa_electra.types import DatasetConfig, ModelConfig, TrainingConfig
 
 
 @dataclass(frozen=True, slots=True)
@@ -27,10 +28,111 @@ class EvaluationResult:
     eval_seconds: float
 
 
+def set_seed(seed: int = 42) -> None:
+    """Seed Python, NumPy, PyTorch, and Hugging Face Transformers for reproducibility."""
+    import numpy as np
+    import torch
+    from transformers import set_seed as hf_set_seed
+
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False
+    hf_set_seed(seed)
+
+
+def cleanup_gpu() -> None:
+    """Release cached PyTorch CUDA memory between runs."""
+    gc.collect()
+    try:
+        import torch
+
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+    except ImportError:
+        pass
+
+
+def compute_metrics(eval_pred: Any) -> dict[str, float]:
+    """Compute accuracy, weighted/macro precision/recall/F1, and per-class F1."""
+    import numpy as np
+    from sklearn.metrics import accuracy_score, precision_recall_fscore_support
+
+    predictions, labels = eval_pred
+    if isinstance(predictions, tuple):
+        predictions = predictions[0]
+    preds = np.argmax(predictions, axis=1)
+
+    label_ids = [0, 1, 2]
+    accuracy = float(accuracy_score(labels, preds))
+    precision_w, recall_w, f1_w, _ = precision_recall_fscore_support(
+        labels, preds, labels=label_ids, average="weighted", zero_division=0
+    )
+    precision_m, recall_m, f1_m, _ = precision_recall_fscore_support(
+        labels, preds, labels=label_ids, average="macro", zero_division=0
+    )
+    _, _, f1_per_class, _ = precision_recall_fscore_support(
+        labels, preds, labels=label_ids, average=None, zero_division=0
+    )
+
+    return {
+        "accuracy": accuracy,
+        "precision": float(precision_w),
+        "recall": float(recall_w),
+        "f1": float(f1_w),
+        "macro_precision": float(precision_m),
+        "macro_recall": float(recall_m),
+        "macro_f1": float(f1_m),
+        "positive_f1": float(f1_per_class[0]),
+        "negative_f1": float(f1_per_class[1]),
+        "neutral_f1": float(f1_per_class[2]),
+    }
+
+
+def save_confusion_matrix_plot(true_labels: Any, predicted_labels: Any, output_path: Path) -> Path:
+    """Render and save a confusion matrix heatmap PNG."""
+    import matplotlib.pyplot as plt
+    import seaborn as sns
+    from sklearn.metrics import confusion_matrix
+
+    label_names = [ID2LABEL[i] for i in (0, 1, 2)]
+    cm = confusion_matrix(true_labels, predicted_labels, labels=[0, 1, 2])
+
+    plt.figure(figsize=(8, 6))
+    sns.heatmap(
+        cm,
+        annot=True,
+        fmt="d",
+        cmap="Blues",
+        xticklabels=label_names,
+        yticklabels=label_names,
+        annot_kws={"size": 16},
+    )
+    plt.title("Confusion Matrix", fontsize=18)
+    plt.xlabel("Predicted Label", fontsize=14)
+    plt.ylabel("True Label", fontsize=14)
+    plt.tight_layout()
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    plt.savefig(output_path, dpi=300)
+    plt.close()
+    return output_path
+
+
+def _model_slug(model_cfg: ModelConfig) -> str:
+    if model_cfg.architecture == "baseline":
+        return "electra_baseline"
+    if model_cfg.architecture == "birnn":
+        return f"electra_bi{model_cfg.rnn_type}"
+    return "electra_interactive_attention"
+
+
 def _run_dir_name(model_cfg: ModelConfig, dataset_name: str, run_tag: str | None) -> str:
-    safe_backbone = model_cfg.backbone.replace("/", "_")
     suffix = f"_{run_tag}" if run_tag else ""
-    return f"{safe_backbone}_{model_cfg.architecture}_{dataset_name}{suffix}"
+    return f"{dataset_name}{suffix}"
 
 
 def evaluate_model(
@@ -48,8 +150,7 @@ def evaluate_model(
     ckpt = Path(checkpoint_dir)
     model, _ = load_saved_model(ckpt)
     tokenizer = AutoTokenizer.from_pretrained(str(ckpt))
-    device = "cuda" if torch.cuda.is_available() else "cpu"
-    model.to(device)
+    model.to("cuda" if torch.cuda.is_available() else "cpu")
 
     tokenized_test = to_hf_dataset(test_samples, tokenizer, max_length=max_length)
     eval_trainer = Trainer(
@@ -109,10 +210,11 @@ def train_and_evaluate(
     train_ds = to_hf_dataset(loaded.train, tokenizer, max_length=train_cfg.max_length)
     val_ds = to_hf_dataset(loaded.val, tokenizer, max_length=train_cfg.max_length)
 
+    slug = _model_slug(model_cfg)
     run_name = _run_dir_name(model_cfg, dataset_cfg.name, run_tag)
-    results_dir = train_cfg.output_root / "runs" / run_name
-    checkpoint_dir = train_cfg.output_root / "checkpoints" / run_name
-    logs_dir = train_cfg.output_root / "logs" / run_name
+    results_dir = train_cfg.output_root / "runs" / slug / run_name
+    checkpoint_dir = train_cfg.output_root / "checkpoints" / slug / run_name
+    logs_dir = train_cfg.output_root / "logs" / slug / run_name
 
     model = build_model(model_cfg)
     model.to("cuda" if torch.cuda.is_available() else "cpu")
@@ -177,11 +279,10 @@ def search_best_seed(
 
     for offset in range(max_trials):
         seed = start_seed + offset
-        trial_cfg = replace(train_cfg, seed=seed)
         result, _ = train_and_evaluate(
             dataset_cfg,
             model_cfg,
-            trial_cfg,
+            replace(train_cfg, seed=seed),
             include_augmented=include_augmented,
             run_tag=f"seed_{seed}",
             splits=splits,
@@ -191,8 +292,7 @@ def search_best_seed(
             f"macro_f1={result.macro_f1:.4f}"
         )
 
-        is_new_best = best_result is None or result.accuracy > best_result.accuracy
-        if is_new_best:
+        if best_result is None or result.accuracy > best_result.accuracy:
             if best_result is not None and best_result.checkpoint_dir.exists():
                 shutil.rmtree(best_result.checkpoint_dir, ignore_errors=True)
             best_result = result

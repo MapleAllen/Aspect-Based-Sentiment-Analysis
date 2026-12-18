@@ -9,22 +9,44 @@ Aspect-Based Sentiment Analysis (ATSA and ACSA) using ELECTRA encoders, bidirect
 ```text
 ABSA-ELECTRA/
 ├── configs/
-│   ├── datasets.yaml          # SemEval14 and MAMS dataset presets
-│   └── training.yaml          # Default model and training hyperparameters
+│   ├── datasets.yaml                        # SemEval14 and MAMS dataset presets
+│   ├── training.yaml                        # Default training hyperparameters
+│   └── experiments/                         # Model experiment presets
+│       ├── electra_baseline.yaml
+│       ├── electra_bilstm.yaml
+│       ├── electra_bigru.yaml
+│       └── electra_interactive_attention.yaml
 ├── data/
-│   ├── raw/                   # Unmodified SemEval14 and MAMS XML files
-│   └── processed/             # Cleaned, split, and LLM-augmented XML files
+│   ├── raw/                                 # Unmodified SemEval14 and MAMS XML files
+│   └── processed/                           # Cleaned, split, and LLM-augmented XML files
+├── outputs/
+│   ├── README.md                            # Checkpoint and figure layout notes
+│   ├── checkpoints/                         # Per-model checkpoint placeholders (weights git-ignored)
+│   │   ├── electra_baseline/
+│   │   ├── electra_bilstm/
+│   │   ├── electra_bigru/
+│   │   └── electra_interactive_attention/
+│   └── visualizations/                      # Attention figure output placeholder
 ├── src/absa_electra/
-│   ├── types.py               # Domain dataclasses and polarity label maps
-│   ├── config.py              # YAML configuration loader
-│   ├── data/                  # XML parsers, cleaning, offset repair, HF datasets
-│   ├── augmentation/          # CDA/ADA and elaboration data augmentation
-│   ├── models/                # baseline, birnn, and interactive_attention classifiers
-│   ├── training/              # Trainer loop, metrics, seed search
-│   ├── visualization/         # Attention heatmaps, bar charts, text highlights
-│   └── cli/                   # Thin CLI entrypoints
-└── tests/                     # Unit and dataset characterization tests
+│   ├── __init__.py                          # Public package exports
+│   ├── config.py                            # Domain dataclasses and YAML loaders
+│   ├── data.py                              # XML parsing, cleaning, offset repair, splits, HF datasets
+│   ├── augmentation.py                      # OpenAI-compatible client, CDA/ADA, elaboration
+│   ├── models.py                            # Baseline, BiRNN, InteractiveAttention, checkpoint I/O
+│   ├── trainer.py                           # Seeding, metrics, Trainer loop, seed search
+│   ├── visualization.py                     # Attention heatmaps, bar charts, text highlights
+│   └── cli.py                               # Unified CLI entrypoints
+└── tests/                                   # Unit and dataset characterization tests
 ```
+
+## Model experiments
+
+| Architecture | Config | Checkpoint placeholder | Notes |
+| :--- | :--- | :--- | :--- |
+| ELECTRA Baseline | `configs/experiments/electra_baseline.yaml` | `outputs/checkpoints/electra_baseline/` | ELECTRA sequence classification head |
+| ELECTRA + BiLSTM | `configs/experiments/electra_bilstm.yaml` | `outputs/checkpoints/electra_bilstm/` | ELECTRA `[CLS]` + mean-pooled BiLSTM |
+| ELECTRA + BiGRU | `configs/experiments/electra_bigru.yaml` | `outputs/checkpoints/electra_bigru/` | ELECTRA `[CLS]` + mean-pooled BiGRU |
+| ELECTRA + BiLSTM + Interactive Attention | `configs/experiments/electra_interactive_attention.yaml` | `outputs/checkpoints/electra_interactive_attention/` | Proposed bidirectional interactive attention model |
 
 ## Installation
 
@@ -95,17 +117,16 @@ absa-augment elaborate \
 
 ## Train and evaluate models
 
-Train a model on any preset defined in `configs/datasets.yaml` (`semeval14_laptop`, `semeval14_restaurant_atsa`, `semeval14_restaurant_acsa`, `mams_atsa`, `mams_acsa`):
+Select a model preset via `--config` and a dataset preset via `--experiment` (`semeval14_laptop`, `semeval14_restaurant_atsa`, `semeval14_restaurant_acsa`, `mams_atsa`, `mams_acsa`):
 
 ```bash
 absa-train \
+	--config configs/experiments/electra_interactive_attention.yaml \
 	--experiment semeval14_laptop \
-	--arch interactive_attention \
-	--rnn-type lstm \
 	--seed 42
 ```
 
-Pass `--include-augmented` to include the augmented XML files listed in `configs/datasets.yaml`, or pass `--search-seed --target-acc 0.82` to run multi-seed search. Available architectures are `baseline`, `birnn`, and `interactive_attention`.
+Pass `--include-augmented` to include the augmented XML files listed in `configs/datasets.yaml`, or pass `--search-seed --target-acc 0.82` to run multi-seed search. All commands are also exposed under the single `absa` entrypoint (for example `absa train ...` or `PYTHONPATH=src python3 -m absa_electra.cli train ...`).
 
 ## Visualize attention weights
 
@@ -113,7 +134,7 @@ Generate PDF and PNG attention heatmaps, top-K bar plots, inline token highlight
 
 ```bash
 absa-visualize \
-	--checkpoint outputs/checkpoints/google_electra-base-discriminator_interactive_attention_mams_atsa \
+	--checkpoint outputs/checkpoints/electra_interactive_attention/mams_atsa \
 	--text "The food was delicious, but the service was slow." \
 	--aspects food service \
 	--output-dir outputs/visualizations
