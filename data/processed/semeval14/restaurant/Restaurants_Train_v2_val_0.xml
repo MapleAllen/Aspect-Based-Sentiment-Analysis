@@ -1,0 +1,8162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sentences><sentence id="1209">
+		
+        
+		<text>Outstanding Bagels, but you get what you pay for.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Bagels" polarity="positive" from="12" to="18" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1474">
+		
+        
+		<text>Yes, they use fancy ingredients, but even fancy ingredients don't make for good pizza unless someone knows how to get the crust right.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ingredients" polarity="positive" from="20" to="31" />
+			
+            
+			<aspectTerm term="ingredients" polarity="positive" from="48" to="59" />
+			
+            
+			<aspectTerm term="pizza" polarity="negative" from="80" to="85" />
+			
+            
+			<aspectTerm term="crust" polarity="neutral" from="122" to="127" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1481">
+		
+        
+		<text>The ingredients taste fresher, the crust is thinner and crispier, the slice is less oily, and it's never burnt like it occasionally is at Joe's.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ingredients" polarity="positive" from="4" to="15" />
+			
+            
+			<aspectTerm term="crust" polarity="positive" from="35" to="40" />
+			
+            
+			<aspectTerm term="slice" polarity="positive" from="70" to="75" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2686">
+		
+        
+		<text>The place is small and intimate and you may feel a little crowded, but the service is excellent and it's great for friends out, a romantic date, or a special occasion.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="75" to="82" />
+			
+            
+			<aspectTerm term="place" polarity="negative" from="4" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="305">
+		
+        
+		<text>The sushi is also great!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sushi" polarity="positive" from="4" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2932">
+		
+        
+		<text>First, the waiter who served us neglected to fill us in on the specials, which I would have chosen had I known about them.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="waiter" polarity="negative" from="11" to="17" />
+			
+            
+			<aspectTerm term="specials" polarity="positive" from="63" to="71" />
+			
+            
+			<aspectTerm term="served" polarity="negative" from="22" to="28" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3494">
+		
+        
+		<text>Went to Ottimo and was expecting outstanding pizza (as I love La Pizza Fresca).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pizza" polarity="neutral" from="45" to="50" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2240">
+		
+        
+		<text>The service was fast and friendly and the food was very tasty and they had the best hot sauce to add to your meals.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="4" to="11" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="42" to="46" />
+			
+            
+			<aspectTerm term="hot sauce" polarity="positive" from="84" to="93" />
+			
+            
+			<aspectTerm term="meals" polarity="neutral" from="109" to="114" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1158">
+		
+        
+		<text>Good food at the restaurant (a bit expensive, but great if you want to impress your date).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="5" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="414">
+		
+        
+		<text>Average to good Thai food, but terrible delivery.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Thai food" polarity="positive" from="16" to="25" />
+			
+            
+			<aspectTerm term="delivery" polarity="negative" from="40" to="48" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="547">
+		
+        
+		<text>I've had to wait only a few times during lunch but this place is definitely worth the wait.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="lunch" polarity="neutral" from="41" to="46" />
+			
+            
+			<aspectTerm term="wait" polarity="positive" from="86" to="90" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1972">
+		
+        
+		<text>I could have drank 4 glasses of water and still been parched - so watch out.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="glasses of water" polarity="neutral" from="21" to="37" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3381">
+		
+        
+		<text>In fact, two people could really share one plate.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="plate" polarity="positive" from="43" to="48" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3506">
+		
+        
+		<text>For years, I thought Tuscan cuisine was the best, but Salvatore converted me to the hearty Neapolitan fare on my first visit.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Neapolitan fare" polarity="positive" from="91" to="106" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="708">
+		
+        
+		<text>This place has the best interior I have seen anywhere in the northside of W'burg, and will impress whoever you bring there.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="interior" polarity="positive" from="24" to="32" />
+			
+            
+			<aspectTerm term="place" polarity="positive" from="5" to="10" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1022">
+		
+        
+		<text>The waitress remembers me and is very friendly, she knows what my regular is and that's the fried mini buns with the condensed milk and the assorted fruits on bean curd.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="waitress" polarity="positive" from="4" to="12" />
+			
+            
+			<aspectTerm term="fried mini buns with the condensed milk and the assorted fruits on bean curd" polarity="positive" from="92" to="168" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="722">
+		
+        
+		<text>I like the ambience, it's very dark and original.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ambience" polarity="positive" from="11" to="19" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1192">
+		
+        
+		<text>They sell special sushi, everything have a topping, sauce and etc.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sushi" polarity="positive" from="18" to="23" />
+			
+            
+			<aspectTerm term="sauce" polarity="positive" from="52" to="57" />
+			
+            
+			<aspectTerm term="topping" polarity="positive" from="43" to="50" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="687">
+		
+        
+		<text>I'd highly recommend it for a special occasion -- it provides and intimate setting and nice service.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="setting" polarity="positive" from="75" to="82" />
+			
+            
+			<aspectTerm term="service" polarity="positive" from="92" to="99" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1930">
+		
+        
+		<text>When my dessert came, there was a candle in it - not because anyone asked for one - but because the waiter must have seen me opening my birthday card and gift, and said he knew it was a special occasion of some sort.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dessert" polarity="neutral" from="8" to="15" />
+			
+            
+			<aspectTerm term="waiter" polarity="positive" from="100" to="106" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2595">
+		
+        
+		<text>THe back garden sitting area is very pleasant, where you can see their personal herb garden.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="back garden sitting area" polarity="positive" from="4" to="28" />
+			
+            
+			<aspectTerm term="personal herb garden" polarity="positive" from="71" to="91" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="814">
+		
+        
+		<text>The food was absolutely amazing!!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="4" to="8" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="981">
+		
+        
+		<text>Nha Trang, while being notorious for utter lack of comfort and decor, horribly slow wait staff and horribly quick meals, is one of the best vietnamese restaurants i've ever been to. the pho is delicious and comes with very fresh vegetables.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="comfort" polarity="negative" from="51" to="58" />
+			
+            
+			<aspectTerm term="decor" polarity="negative" from="63" to="68" />
+			
+            
+			<aspectTerm term="wait staff" polarity="negative" from="84" to="94" />
+			
+            
+			<aspectTerm term="meals" polarity="negative" from="114" to="119" />
+			
+            
+			<aspectTerm term="pho" polarity="positive" from="186" to="189" />
+			
+            
+			<aspectTerm term="vegetables" polarity="positive" from="229" to="239" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="198">
+		
+        
+		<text>Odd for Ave B, not just odd, The place attracts an eclectic crowd to say the least.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="place" polarity="positive" from="33" to="38" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1755">
+		
+        
+		<text>The pizza was pretty good and huge.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pizza" polarity="positive" from="4" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1000">
+		
+        
+		<text>The food is good, especially their more basic dishes, and the drinks are delicious.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="4" to="8" />
+			
+            
+			<aspectTerm term="dishes" polarity="positive" from="46" to="52" />
+			
+            
+			<aspectTerm term="drinks" polarity="positive" from="62" to="68" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3146">
+		
+        
+		<text>Based on the reviews for dinner, this is a place I would reconsider revisiting for that, but definitely not for Dim Sum again.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Dim Sum" polarity="negative" from="112" to="119" />
+			
+            
+			<aspectTerm term="dinner" polarity="positive" from="25" to="31" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2700">
+		
+        
+		<text>I went here with a friend on a whim, we went someplace else first and couldn't get a table.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table" polarity="negative" from="85" to="90" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2988">
+		
+        
+		<text>Last time I went here, the waitress didn't come back after taking our order.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="waitress" polarity="negative" from="27" to="35" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2387">
+		
+        
+		<text>Several of the dim sum orders had about 6-8 pieces.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dim sum orders" polarity="neutral" from="15" to="29" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2042">
+		
+        
+		<text>Not worth the prices.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="negative" from="14" to="20" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2968">
+		
+        
+		<text>Nice ambiance, nice little bar, good bartender, Francois, and good service.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bar" polarity="positive" from="27" to="30" />
+			
+            
+			<aspectTerm term="bartender" polarity="positive" from="37" to="46" />
+			
+            
+			<aspectTerm term="service" polarity="positive" from="67" to="74" />
+			
+            
+			<aspectTerm term="ambiance" polarity="positive" from="5" to="13" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1326">
+		
+        
+		<text>They treated us well and the food was extremely fresh and well-prepared.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="29" to="33" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="842">
+		
+        
+		<text>Service was decent, but not as smooth as I would expect from a place with these prices and reputation.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="negative" from="80" to="86" />
+			
+            
+			<aspectTerm term="reputation" polarity="positive" from="91" to="101" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2320">
+		
+        
+		<text>Service was slow, but the people were friendly.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Service" polarity="negative" from="0" to="7" />
+			
+            
+			<aspectTerm term="people" polarity="positive" from="26" to="32" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="562">
+		
+        
+		<text>Our tiny table for two (dinner plates hung over edge) was right in the middle of one of the lanes of waiter traffic.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table" polarity="negative" from="9" to="14" />
+			
+            
+			<aspectTerm term="waiter traffic" polarity="negative" from="101" to="115" />
+			
+            
+			<aspectTerm term="dinner plates" polarity="negative" from="24" to="37" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2936">
+		
+        
+		<text>The strong scents coming from the left and right of me negatively affected my taste buds.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="scents" polarity="negative" from="11" to="17" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3588">
+		
+        
+		<text>people are rude bit again it's new york!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="people" polarity="negative" from="0" to="6" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2356">
+		
+        
+		<text>And the fried clams had just enough kick to them to make 'em worth eating.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="fried clams" polarity="positive" from="8" to="19" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2350">
+		
+        
+		<text>My boyfriend ate tuna and it was cooked perfectly!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="tuna" polarity="positive" from="17" to="21" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3421">
+		
+        
+		<text>Probably much busier for lunch, it's seldom crowded for dinner (too close to downtown).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="lunch" polarity="neutral" from="25" to="30" />
+			
+            
+			<aspectTerm term="dinner" polarity="neutral" from="56" to="62" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1303">
+		
+        
+		<text>There are much better places in NY with better prices.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="negative" from="47" to="53" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2289">
+		
+        
+		<text>The service is good and the restaurant is clean.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="158">
+		
+        
+		<text>We were fast to order the appetizer platter since we were very hungry.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="appetizer platter" polarity="neutral" from="26" to="43" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2773">
+		
+        
+		<text>Slightly above average wines start at $70+ with only one selection listed at $30+.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wines" polarity="negative" from="23" to="28" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="272">
+		
+        
+		<text>Pair you food with the excellent beers on tap or their well priced wine list.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="neutral" from="9" to="13" />
+			
+            
+			<aspectTerm term="beers on tap" polarity="positive" from="33" to="45" />
+			
+            
+			<aspectTerm term="wine list" polarity="positive" from="67" to="76" />
+			
+            
+			<aspectTerm term="priced" polarity="positive" from="60" to="66" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2089">
+		
+        
+		<text>Excellent dumplings served amid clean, chic decor.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dumplings" polarity="positive" from="10" to="19" />
+			
+            
+			<aspectTerm term="decor" polarity="positive" from="44" to="49" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1617">
+		
+        
+		<text>Two people in our party felt like something else, and Volare immediately obliged with two great dishes that were not in their regular menu.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dishes" polarity="positive" from="96" to="102" />
+			
+            
+			<aspectTerm term="menu" polarity="neutral" from="134" to="138" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2209">
+		
+        
+		<text>This place is really trendy but they have forgotten about the most important part of a  restaurant, the food.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="negative" from="104" to="108" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3639">
+		
+        
+		<text>We also had shared a house salad that was fresh.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="house salad" polarity="positive" from="21" to="32" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="186">
+		
+        
+		<text>The ambience is pretty and nice for conversation, so a casual lunch here would probably be best.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ambience" polarity="positive" from="4" to="12" />
+			
+            
+			<aspectTerm term="lunch" polarity="positive" from="62" to="67" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="812">
+		
+        
+		<text>The food was delicious and the waiter was incredibly helpful and attentive (considering we were the only ones there for the first hour).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="4" to="8" />
+			
+            
+			<aspectTerm term="waiter" polarity="positive" from="31" to="37" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2431">
+		
+        
+		<text>The parathas and kebabs are made when ordered ensuring a level of freshness that is unsurpassed.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="parathas" polarity="positive" from="4" to="12" />
+			
+            
+			<aspectTerm term="kebabs" polarity="positive" from="17" to="23" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3676">
+		
+        
+		<text>The wine is always good, the tapas are always yummy, especially with the warm pita bread.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wine" polarity="positive" from="4" to="8" />
+			
+            
+			<aspectTerm term="tapas" polarity="positive" from="29" to="34" />
+			
+            
+			<aspectTerm term="pita bread" polarity="positive" from="78" to="88" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2165">
+		
+        
+		<text>The bagel was huge.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bagel" polarity="neutral" from="4" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="131">
+		
+        
+		<text>Big Wong gets big Ups for a fine establishment.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="establishment" polarity="positive" from="33" to="46" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2721">
+		
+        
+		<text>It's simply the best meal in NYC.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="meal" polarity="positive" from="21" to="25" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2307">
+		
+        
+		<text>Personal pans are the perfect size for those hungry nights.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Personal pans" polarity="positive" from="0" to="13" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="563">
+		
+        
+		<text>I was back-to-back with the diner at the table behind me and wait staff had to hoist trays over our heads as they squeezed past us again and again.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="diner" polarity="neutral" from="28" to="33" />
+			
+            
+			<aspectTerm term="wait staff" polarity="negative" from="61" to="71" />
+			
+            
+			<aspectTerm term="table" polarity="negative" from="41" to="46" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2124">
+		
+        
+		<text>Staff is very accommodating.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Staff" polarity="positive" from="0" to="5" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2012">
+		
+        
+		<text>While we thoroughly enjoyed the food, it was annoying to scream across the table for conversation.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="32" to="36" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="574">
+		
+        
+		<text>Moderate prices.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="neutral" from="9" to="15" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3511">
+		
+        
+		<text>A gentleman, maybe the manager, came to our table, and without so much as a smile or greeting asked for our order.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="manager" polarity="negative" from="23" to="30" />
+			
+            
+			<aspectTerm term="table" polarity="neutral" from="44" to="49" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="835">
+		
+        
+		<text>The food was very expensive (we spent $160 for lunch for two) but extremely tasty.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="lunch" polarity="negative" from="47" to="52" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2080">
+		
+        
+		<text>We even had a visit from the Manager who wanted to make sure we were enjoying ourselves.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Manager" polarity="positive" from="29" to="36" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2718">
+		
+        
+		<text>The first time I went, and was completely taken by the live jazz band and atmosphere, I ordered the Lobster Cobb Salad.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="live jazz band" polarity="positive" from="55" to="69" />
+			
+            
+			<aspectTerm term="atmosphere" polarity="positive" from="74" to="84" />
+			
+            
+			<aspectTerm term="Lobster Cobb Salad" polarity="neutral" from="100" to="118" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2171">
+		
+        
+		<text>The food options rule.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food options" polarity="positive" from="4" to="16" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1532">
+		
+        
+		<text>Made my dining experience uncomfortable.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dining experience" polarity="negative" from="8" to="25" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="340">
+		
+        
+		<text>The rice was poor quality and was cooked so badly it was hard.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="rice" polarity="negative" from="4" to="8" />
+			
+            
+			<aspectTerm term="quality" polarity="negative" from="18" to="25" />
+			
+            
+			<aspectTerm term="cooked" polarity="negative" from="34" to="40" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3423">
+		
+        
+		<text>We had the lobster sandwich and it was FANTASTIC.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="lobster sandwich" polarity="positive" from="11" to="27" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="885">
+		
+        
+		<text>While this is a pretty place in that overly cute French way, the food was insultingly horrible.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="place" polarity="positive" from="23" to="28" />
+			
+            
+			<aspectTerm term="food" polarity="negative" from="65" to="69" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="572">
+		
+        
+		<text>I had the best ravioli ever.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ravioli" polarity="positive" from="15" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="896">
+		
+        
+		<text>Ummm...the beer was cold.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="beer" polarity="positive" from="11" to="15" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="800">
+		
+        
+		<text>My fiance took me to Scopa last week for my birthday and I couldn't believe the food.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="80" to="84" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3044">
+		
+        
+		<text>I've had the chicken with garlic sauce, chicken with black bean sauce, and hunan chicken.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="chicken with garlic sauce" polarity="neutral" from="13" to="38" />
+			
+            
+			<aspectTerm term="chicken with black bean sauce" polarity="neutral" from="40" to="69" />
+			
+            
+			<aspectTerm term="hunan chicken" polarity="neutral" from="75" to="88" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2062">
+		
+        
+		<text>just got back from lunch at Tamarind and it was excellent.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="lunch" polarity="positive" from="19" to="24" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3047">
+		
+        
+		<text>We, there were four of us, arrived at noon - the place was empty - and the staff acted like we were imposing on them and they were very rude.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="staff" polarity="negative" from="75" to="80" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="466">
+		
+        
+		<text>The bruscetta is a bit soggy, but the salads were fresh, included a nice mix of greens (not iceberg) all dishes are served piping hot from the kitchen.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bruscetta" polarity="negative" from="4" to="13" />
+			
+            
+			<aspectTerm term="salads" polarity="positive" from="38" to="44" />
+			
+            
+			<aspectTerm term="dishes" polarity="positive" from="105" to="111" />
+			
+            
+			<aspectTerm term="mix of greens" polarity="positive" from="73" to="86" />
+			
+            
+			<aspectTerm term="iceberg" polarity="neutral" from="92" to="99" />
+			
+            
+			<aspectTerm term="served" polarity="positive" from="116" to="122" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2261">
+		
+        
+		<text>Their sake list was extensive, but we were looking for Purple Haze, which wasn't listed but made for us upon request!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sake list" polarity="positive" from="6" to="15" />
+			
+            
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="937">
+		
+        
+		<text>INCREDIBLY POOR SERVICE AN FOOD QUALITY AT EXORBITANT PRICES.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="SERVICE" polarity="negative" from="16" to="23" />
+			
+            
+			<aspectTerm term="FOOD QUALITY" polarity="negative" from="27" to="39" />
+			
+            
+			<aspectTerm term="PRICES" polarity="negative" from="54" to="60" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="520">
+		
+        
+		<text>Did I mention the wine?</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wine" polarity="neutral" from="18" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="941">
+		
+        
+		<text>The service was excellent - friendly and attentive.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1415">
+		
+        
+		<text>Disappointing food, lousy service.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="negative" from="14" to="18" />
+			
+            
+			<aspectTerm term="service" polarity="negative" from="26" to="33" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="779">
+		
+        
+		<text>Make reservations but expect to be delayed 15-20 minutes as the hosting staff was having difficulty seating guests who arrived with a reservation because they probably had a lot of walk ins being so close to Time Square.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="hosting staff" polarity="negative" from="64" to="77" />
+			
+            
+			<aspectTerm term="reservations" polarity="negative" from="5" to="17" />
+			
+            
+			<aspectTerm term="reservation" polarity="neutral" from="134" to="145" />
+			
+            
+			<aspectTerm term="seating" polarity="negative" from="100" to="107" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="464">
+		
+        
+		<text>The ambiance is minimal the food is not phenomenal, but some dishes are quite good, such as the eggplant parmesan, veal in carozza chicken saltimbocca.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ambiance" polarity="positive" from="4" to="12" />
+			
+            
+			<aspectTerm term="food" polarity="negative" from="28" to="32" />
+			
+            
+			<aspectTerm term="dishes" polarity="positive" from="61" to="67" />
+			
+            
+			<aspectTerm term="eggplant parmesan" polarity="positive" from="96" to="113" />
+			
+            
+			<aspectTerm term="veal in carozza chicken saltimbocca" polarity="positive" from="115" to="150" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1911">
+		
+        
+		<text>I had a terrific meal, and our server guided us toward a very nice wine in our price range, instead of allowing us to purchase a similarly priced wine that wasn't as good.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="meal" polarity="positive" from="17" to="21" />
+			
+            
+			<aspectTerm term="server" polarity="positive" from="31" to="37" />
+			
+            
+			<aspectTerm term="wine" polarity="positive" from="67" to="71" />
+			
+            
+			<aspectTerm term="wine" polarity="negative" from="146" to="150" />
+			
+            
+			<aspectTerm term="price range" polarity="positive" from="79" to="90" />
+			
+            
+			<aspectTerm term="priced" polarity="neutral" from="139" to="145" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1925">
+		
+        
+		<text>Very excited to hear that short-term Chef Jason Narone has moved on, he truly was a low point of their Sterling track record.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Chef" polarity="negative" from="37" to="41" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="891">
+		
+        
+		<text>The food itself was just ok - nothing spectacular - but the service was awful.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="neutral" from="4" to="8" />
+			
+            
+			<aspectTerm term="service" polarity="negative" from="60" to="67" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2616">
+		
+        
+		<text>I have never had cheesecake like this.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="cheesecake" polarity="positive" from="17" to="27" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1846">
+		
+        
+		<text>The highlight of the night was the mayonaisse for my side of fries I received from one of the food runners, which is not good considering the bill was nearly $100.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="mayonaisse" polarity="negative" from="35" to="45" />
+			
+            
+			<aspectTerm term="food runners" polarity="neutral" from="94" to="106" />
+			
+            
+			<aspectTerm term="bill" polarity="negative" from="142" to="146" />
+			
+            
+			<aspectTerm term="fries" polarity="negative" from="61" to="66" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2497">
+		
+        
+		<text>The Pad Thai is excellent here, as well.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Pad Thai" polarity="positive" from="4" to="12" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2156">
+		
+        
+		<text>The bagels are also reasonably priced for NYC.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bagels" polarity="positive" from="4" to="10" />
+			
+            
+			<aspectTerm term="priced" polarity="positive" from="31" to="37" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3475">
+		
+        
+		<text>It takes forever to get a drink and they almost always forget to bring something (although they dont forget to charge you for it.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="drink" polarity="neutral" from="26" to="31" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2348">
+		
+        
+		<text>We made early dinner reservations and were thoroughly impressed, reminds me of my grandfather, its old school Italian scenery with lots of fun stuff to admire.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="scenery" polarity="positive" from="118" to="125" />
+			
+            
+			<aspectTerm term="dinner reservations" polarity="positive" from="14" to="33" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2263">
+		
+        
+		<text>We went around 9:30 on a Friday and it had died down a bit by then so the service was great!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="74" to="81" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3520">
+		
+        
+		<text>There is actually space to breathe and the decor sets the tone for an intimate dinner.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="space" polarity="positive" from="18" to="23" />
+			
+            
+			<aspectTerm term="decor" polarity="positive" from="43" to="48" />
+			
+            
+			<aspectTerm term="dinner" polarity="neutral" from="79" to="85" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="379">
+		
+        
+		<text>Acceptable prices.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="11" to="17" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="450">
+		
+        
+		<text>Their eggplant is so delicate, sweet tender!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="eggplant" polarity="positive" from="6" to="14" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2555">
+		
+        
+		<text>Service is friendly, prices are good - delivery time was a little slow, but for the way this pizza tastes, I'm willing to overlook it.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Service" polarity="positive" from="0" to="7" />
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="21" to="27" />
+			
+            
+			<aspectTerm term="delivery time" polarity="negative" from="39" to="52" />
+			
+            
+			<aspectTerm term="pizza" polarity="positive" from="93" to="98" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3647">
+		
+        
+		<text>We were seated and ignored by waitstaff.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="waitstaff" polarity="negative" from="30" to="39" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1948">
+		
+        
+		<text>We've been following chef Lyle's food around New York for 15 years and while remaining classic, his innovations with bistro fare have made us return and return.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bistro fare" polarity="positive" from="117" to="128" />
+			
+            
+			<aspectTerm term="chef" polarity="positive" from="21" to="25" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="33" to="37" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3322">
+		
+        
+		<text>He offers subpar service and has no personality.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="negative" from="17" to="24" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2026">
+		
+        
+		<text>Butter was melted, white wine warm, cheese oozing everywhere.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Butter" polarity="negative" from="0" to="6" />
+			
+            
+			<aspectTerm term="white wine" polarity="negative" from="19" to="29" />
+			
+            
+			<aspectTerm term="cheese" polarity="negative" from="36" to="42" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="930">
+		
+        
+		<text>Try the Times Square cocktail -- ginger lemonade with vodka (also available without vodka.)</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Times Square cocktail" polarity="positive" from="8" to="29" />
+			
+            
+			<aspectTerm term="ginger lemonade with vodka" polarity="positive" from="33" to="59" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1908">
+		
+        
+		<text>The restaurant is very small so reservations are a must.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="reservations" polarity="neutral" from="32" to="44" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1381">
+		
+        
+		<text>Tried the pad see ew on the recommendation of the last reviewer since it's one of my favorite dishes.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pad see ew" polarity="neutral" from="10" to="20" />
+			
+            
+			<aspectTerm term="dishes" polarity="positive" from="94" to="100" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1986">
+		
+        
+		<text>If presentation and service is your thing, then this magic show works.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="20" to="27" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2604">
+		
+        
+		<text>Right off the L in Brooklyn this is a nice cozy place with good pizza.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pizza" polarity="positive" from="64" to="69" />
+			
+            
+			<aspectTerm term="place" polarity="positive" from="48" to="53" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2938">
+		
+        
+		<text>they didn't disappoint, service from the second i arrived at the door was extremely pleasant and attentive with almost one server per table.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="24" to="31" />
+			
+            
+			<aspectTerm term="server" polarity="positive" from="123" to="129" />
+			
+            
+			<aspectTerm term="table" polarity="neutral" from="134" to="139" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1785">
+		
+        
+		<text>It costs $2 extra to turn a regular roll into an inside-out roll, but the roll more than triples in size, and that's not just from the rice.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="roll" polarity="negative" from="36" to="40" />
+			
+            
+			<aspectTerm term="roll" polarity="negative" from="60" to="64" />
+			
+            
+			<aspectTerm term="roll" polarity="negative" from="74" to="78" />
+			
+            
+			<aspectTerm term="rice" polarity="neutral" from="135" to="139" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="766">
+		
+        
+		<text>The dim sum however was very good.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dim sum" polarity="positive" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1140">
+		
+        
+		<text>Anyways, if you're in the neighborhood to eat good food, I wouldn't waste my time trying to find something, rather go across the street to Tamari.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="51" to="55" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1951">
+		
+        
+		<text>Even though the restaurant was packed, we were seated promptly and even asked for a table upstairs with no problems.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table" polarity="positive" from="84" to="89" />
+			
+            
+			<aspectTerm term="seated" polarity="positive" from="47" to="53" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2599">
+		
+        
+		<text>The place is so cool and the service is prompt and courteous.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="29" to="36" />
+			
+            
+			<aspectTerm term="place" polarity="positive" from="4" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="36">
+		
+        
+		<text>This was the worst dining experience I've ever had.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dining experience" polarity="negative" from="19" to="36" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="869">
+		
+        
+		<text>The ambience is authentic and relaxing and we have always received attentive and prompt service.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ambience" polarity="positive" from="4" to="12" />
+			
+            
+			<aspectTerm term="service" polarity="positive" from="88" to="95" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2394">
+		
+        
+		<text>Until you realize that their five minutes is meaningless and your wait may be anywhere from two to twenty minutes it may be frustrating.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wait" polarity="negative" from="66" to="70" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="693">
+		
+        
+		<text>Everything is always cooked to perfection, the service is excellent, the decor cool and understated.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="47" to="54" />
+			
+            
+			<aspectTerm term="decor" polarity="positive" from="73" to="78" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1496">
+		
+        
+		<text>Turned out there was full service upstairs and sat down.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="26" to="33" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1078">
+		
+        
+		<text>The fillings may be unconventional but the dosa batter is definitely authentic and the combinations very tasty.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="fillings" polarity="neutral" from="4" to="12" />
+			
+            
+			<aspectTerm term="dosa batter" polarity="positive" from="43" to="54" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2709">
+		
+        
+		<text>The desserts are more appealing then stuffy overpriced French restaurants.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="desserts" polarity="positive" from="4" to="12" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3467">
+		
+        
+		<text>No you're going to go back because the food was good.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="39" to="43" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1711">
+		
+        
+		<text>Diner food at bistro prices is a bummer....</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="negative" from="6" to="10" />
+			
+            
+			<aspectTerm term="prices" polarity="negative" from="21" to="27" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3417">
+		
+        
+		<text>While the new restaurant still features much of the same classical furniture that made Tiffin so attractive, the menu has been overhauled.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="classical furniture" polarity="positive" from="57" to="76" />
+			
+            
+			<aspectTerm term="menu" polarity="negative" from="113" to="117" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="731">
+		
+        
+		<text>Try the mediterranean salad, it is a true experience for your taste buds!!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="mediterranean salad" polarity="positive" from="8" to="27" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3039">
+		
+        
+		<text>I do not recommend lunch specials just because it tastes the same with other regular chinese restaurant.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="lunch specials" polarity="negative" from="19" to="33" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1530">
+		
+        
+		<text>I've overheard comments from him to his employees that should not have been delivered in the dining area and I've been sitting there while he lectured another customer.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="employees" polarity="negative" from="40" to="49" />
+			
+            
+			<aspectTerm term="dining area" polarity="neutral" from="93" to="104" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3393">
+		
+        
+		<text>For many people, this may not seem like Authentic Thai food because most places in NYC arent quite authentic.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Thai food" polarity="negative" from="50" to="59" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="840">
+		
+        
+		<text>Food was OK - fish was cooked well.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Food" polarity="neutral" from="0" to="4" />
+			
+            
+			<aspectTerm term="fish" polarity="positive" from="14" to="18" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3516">
+		
+        
+		<text>The prices are about $9 for an entree for dinner and even less for lunch.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="4" to="10" />
+			
+            
+			<aspectTerm term="entree" polarity="positive" from="31" to="37" />
+			
+            
+			<aspectTerm term="dinner" polarity="neutral" from="42" to="48" />
+			
+            
+			<aspectTerm term="lunch" polarity="positive" from="67" to="72" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1483">
+		
+        
+		<text>They're also friendlier here, especially the owner, Kenny.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="owner" polarity="positive" from="45" to="50" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="709">
+		
+        
+		<text>What is even better, is that the prices are very affordable as well, and the food is really good.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="33" to="39" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="77" to="81" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1447">
+		
+        
+		<text>He was terribly thirsty after the meal too.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="meal" polarity="negative" from="34" to="38" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="685">
+		
+        
+		<text>Not sure where the previous reviewer, lonk, dined, but Saul is in a great neighborhood and has great food!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="neighborhood" polarity="positive" from="74" to="86" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="101" to="105" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="410">
+		
+        
+		<text>We were fans of the half-price Saturday night option until some inedible squid during a recent visit.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="squid" polarity="negative" from="73" to="78" />
+			
+            
+			<aspectTerm term="half-price Saturday night option" polarity="positive" from="20" to="52" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2841">
+		
+        
+		<text>I'm no food critic, but I'd like to think I have a tiny bit of experience under my belt having lived in NY for the last 11 years.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="neutral" from="7" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1830">
+		
+        
+		<text>Even after getting pushed out by the no-class Famous Ray's, Sal has risen again to carry on his father's uncle's legacies with a smile, true love for his community, and let's not forget the Outstanding Pizza!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Pizza" polarity="positive" from="202" to="207" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="14">
+		
+        
+		<text>The whole set up is truly unprofessional and I wish Cafe Noir would get some good staff, because despite the current one this is a great place.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="staff" polarity="negative" from="82" to="87" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3098">
+		
+        
+		<text>go here for the drinks!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="drinks" polarity="positive" from="16" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3696">
+		
+        
+		<text>Unlike other places in NYC where the sandwiches you want only come as a triple-decker, here you can get what you want in a reasonably-sized portion (and price).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sandwiches" polarity="negative" from="37" to="47" />
+			
+            
+			<aspectTerm term="price" polarity="positive" from="153" to="158" />
+			
+            
+			<aspectTerm term="portion" polarity="positive" from="140" to="147" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3169">
+		
+        
+		<text>Also a little more expensive than your average bagel place.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bagel" polarity="neutral" from="47" to="52" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2101">
+		
+        
+		<text>They were such a rip-off ($8.95 for four small meat patties in steamed buns) and not worth trying.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="meat patties in steamed buns" polarity="negative" from="47" to="75" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1040">
+		
+        
+		<text>So, for good food i'd recommend it, but not for a fun night out.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="13" to="17" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="759">
+		
+        
+		<text>For great chinese food nearby, you have Wu Liang Ye and Grand Sichuan just a block away.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="chinese food" polarity="positive" from="10" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="610">
+		
+        
+		<text>We had a great time watching the shows and characters and ar food was just what we were looking for.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="shows" polarity="positive" from="33" to="38" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="61" to="65" />
+			
+            
+			<aspectTerm term="characters" polarity="positive" from="43" to="53" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="378">
+		
+        
+		<text>My fish was delicious in an incredible curry sauce.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="fish" polarity="positive" from="3" to="7" />
+			
+            
+			<aspectTerm term="curry sauce" polarity="positive" from="39" to="50" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3250">
+		
+        
+		<text>They are still living in the dark ages and do not have an answering machine, so if you want to make a reservation you are limited.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="reservation" polarity="negative" from="102" to="113" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="116">
+		
+        
+		<text>I have known about this secret for the last 13 years, Emilio(the Godfather) has continued to serve food and wine for the gods at mortal prices.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="99" to="103" />
+			
+            
+			<aspectTerm term="wine" polarity="positive" from="108" to="112" />
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="136" to="142" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2451">
+		
+        
+		<text>The prices were fantastic.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="4" to="10" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1718">
+		
+        
+		<text>Great food, great decor, great service.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="6" to="10" />
+			
+            
+			<aspectTerm term="decor" polarity="positive" from="18" to="23" />
+			
+            
+			<aspectTerm term="service" polarity="positive" from="31" to="38" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1096">
+		
+        
+		<text>This is definitely an  excellent date spot because of the ambiance and on the weekends the  night scene is more than alive.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ambiance" polarity="positive" from="58" to="66" />
+			
+            
+			<aspectTerm term="night scene" polarity="positive" from="92" to="103" />
+			
+            
+			<aspectTerm term="spot" polarity="positive" from="38" to="42" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1538">
+		
+        
+		<text>We ordered a tuna melt - it came with out cheese which just made it a tuna sandwich.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="tuna melt" polarity="negative" from="13" to="22" />
+			
+            
+			<aspectTerm term="cheese" polarity="neutral" from="42" to="48" />
+			
+            
+			<aspectTerm term="tuna sandwich" polarity="negative" from="70" to="83" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3060">
+		
+        
+		<text>Worse of all, $60 was erroneously added to our $80 bill.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bill" polarity="negative" from="51" to="55" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="601">
+		
+        
+		<text>We went to eat at the Jekyll and Hyde restaurant on Friday night and really enjoyed the fun atmosphere and good food.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="atmosphere" polarity="positive" from="92" to="102" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="112" to="116" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="490">
+		
+        
+		<text>If you are in search of the most authentic NYC deli experience look no further than the famous and historic Katz's Deli down on the Lower East Side.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="deli" polarity="positive" from="47" to="51" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3048">
+		
+        
+		<text>They never brought us complimentary noodles, ignored repeated requests for sugar, and threw our dishes on the table.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="noodles" polarity="negative" from="36" to="43" />
+			
+            
+			<aspectTerm term="sugar" polarity="negative" from="75" to="80" />
+			
+            
+			<aspectTerm term="dishes" polarity="negative" from="96" to="102" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1385">
+		
+        
+		<text>Service is extraordinary, yet not overbearing, and the decor brings a taste of trendy SoHo into Queens.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Service" polarity="positive" from="0" to="7" />
+			
+            
+			<aspectTerm term="decor" polarity="positive" from="55" to="60" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="512">
+		
+        
+		<text>Took my mom for Mother's Day, and the maitre d' was pretty rude.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="maitre d'" polarity="negative" from="38" to="47" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="785">
+		
+        
+		<text>Here you get the zen feel without feeling rigid.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="zen feel" polarity="positive" from="17" to="25" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="382">
+		
+        
+		<text>The calamari comes with an incredible sauce, and the duck noodles are yummy as well.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="calamari" polarity="positive" from="4" to="12" />
+			
+            
+			<aspectTerm term="sauce" polarity="positive" from="38" to="43" />
+			
+            
+			<aspectTerm term="duck noodles" polarity="positive" from="53" to="65" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2436">
+		
+        
+		<text>Delicate spices, onions, eggs and a kick-ass roti.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="spices" polarity="positive" from="9" to="15" />
+			
+            
+			<aspectTerm term="onions" polarity="positive" from="17" to="23" />
+			
+            
+			<aspectTerm term="eggs" polarity="positive" from="25" to="29" />
+			
+            
+			<aspectTerm term="roti" polarity="positive" from="45" to="49" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2784">
+		
+        
+		<text>All the pastas are fantastic and the homemade lasagna is some of the best that I have had in the City.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pastas" polarity="positive" from="8" to="14" />
+			
+            
+			<aspectTerm term="homemade lasagna" polarity="positive" from="37" to="53" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2909">
+		
+        
+		<text>skip dessert.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dessert" polarity="negative" from="5" to="12" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="811">
+		
+        
+		<text>The place was real empty but that was because this was the first Sunday they ever opened.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="place" polarity="negative" from="4" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1341">
+		
+        
+		<text>Service was very friendly.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Service" polarity="positive" from="0" to="7" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2116">
+		
+        
+		<text>then we ordered a dinosaur rolls and white tuna sashimi.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dinosaur rolls" polarity="neutral" from="18" to="32" />
+			
+            
+			<aspectTerm term="white tuna sashimi" polarity="neutral" from="37" to="55" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="426">
+		
+        
+		<text>Toons has recently been redone, so it's now a very attractive space.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="space" polarity="positive" from="62" to="67" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2649">
+		
+        
+		<text>This is a nice restaurant if you are looking for a good place to host an intimate dinner meeting with business associates.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dinner meeting" polarity="neutral" from="82" to="96" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3318">
+		
+        
+		<text>I would highly recommend requesting a table by the window.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table by the window" polarity="positive" from="38" to="57" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="78">
+		
+        
+		<text>Over the years the host, Vittorio, and his crew, have always treated me as family--although with all the business this not-so-little gem does, it amazing he's even able to remember a consistent but not-so-frequent visitor.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="crew" polarity="positive" from="43" to="47" />
+			
+            
+			<aspectTerm term="host" polarity="positive" from="19" to="23" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2959">
+		
+        
+		<text>They also have a back garden open in the summer - cute and French with outdoor seating - what more could you ask for?</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="back garden" polarity="positive" from="17" to="28" />
+			
+            
+			<aspectTerm term="outdoor seating" polarity="positive" from="71" to="86" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="314">
+		
+        
+		<text>All I can say is $2 pints during happy hour and the some of the cheapest oysters you'll find in the city, though the quality is some of the best.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="oysters" polarity="positive" from="73" to="80" />
+			
+            
+			<aspectTerm term="quality" polarity="positive" from="117" to="124" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2133">
+		
+        
+		<text>During our meal, the management came over and checked on us and even bought us a round of drinks.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="management" polarity="positive" from="21" to="31" />
+			
+            
+			<aspectTerm term="meal" polarity="neutral" from="11" to="15" />
+			
+            
+			<aspectTerm term="round of drinks" polarity="neutral" from="81" to="96" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2309">
+		
+        
+		<text>There is a downside if you're ordering in -- the delivery guys have MAJOR attitude.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="delivery guys" polarity="negative" from="49" to="62" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3345">
+		
+        
+		<text>not only does make the best pizza in NY , maybe anywhere.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pizza" polarity="positive" from="28" to="33" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2657">
+		
+        
+		<text>Last memorial day, I tried to make reservations but was told they were closed that weekend (interesting, but...).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="reservations" polarity="negative" from="35" to="47" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2770">
+		
+        
+		<text>First of all, this place is *not* romantic, as claimed by Citysearch's editorial review.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="place" polarity="negative" from="19" to="24" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3362">
+		
+        
+		<text>Kenny the owner is always there and he treats my family like we are part of his family.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="owner" polarity="positive" from="10" to="15" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3694">
+		
+        
+		<text>black white shakes came out good also.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="black white shakes" polarity="positive" from="0" to="18" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="665">
+		
+        
+		<text>I would recommend putting your name down and then getting a drink at a local bar first though because of the wait time.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="drink" polarity="neutral" from="60" to="65" />
+			
+            
+			<aspectTerm term="bar" polarity="neutral" from="77" to="80" />
+			
+            
+			<aspectTerm term="wait time" polarity="negative" from="109" to="118" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2445">
+		
+        
+		<text>The bill is approximately $25 for 2 at lunch without drinks.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bill" polarity="neutral" from="4" to="8" />
+			
+            
+			<aspectTerm term="lunch" polarity="neutral" from="39" to="44" />
+			
+            
+			<aspectTerm term="drinks" polarity="neutral" from="53" to="59" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2768">
+		
+        
+		<text>Although the tables may be closely situated, the candle-light, food-quality and service overcompensate.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="candle-light" polarity="positive" from="49" to="61" />
+			
+            
+			<aspectTerm term="food-quality" polarity="positive" from="63" to="75" />
+			
+            
+			<aspectTerm term="service" polarity="positive" from="80" to="87" />
+			
+            
+			<aspectTerm term="tables" polarity="negative" from="13" to="19" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2550">
+		
+        
+		<text>Once they ran out of Gnochi and made it for me from scratch!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Gnochi" polarity="neutral" from="21" to="27" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3688">
+		
+        
+		<text>It is far more popular as a bar than as a restaurant, with only a few tables and the waiter being the bartender, but we greatly enjoyed the unobtrusive atmosphere.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bar" polarity="positive" from="28" to="31" />
+			
+            
+			<aspectTerm term="tables" polarity="negative" from="70" to="76" />
+			
+            
+			<aspectTerm term="waiter" polarity="neutral" from="85" to="91" />
+			
+            
+			<aspectTerm term="bartender" polarity="neutral" from="102" to="111" />
+			
+            
+			<aspectTerm term="atmosphere" polarity="positive" from="152" to="162" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="425">
+		
+        
+		<text>The price is reasonable although the service is poor.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="price" polarity="positive" from="4" to="9" />
+			
+            
+			<aspectTerm term="service" polarity="negative" from="37" to="44" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2211">
+		
+        
+		<text>And the Tom Kha soup was pathetic.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Tom Kha soup" polarity="negative" from="8" to="20" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3083">
+		
+        
+		<text>The wait staff is friendly, and the food has gotten better and better!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wait staff" polarity="positive" from="4" to="14" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="36" to="40" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2016">
+		
+        
+		<text>We began with the cheese fondue (the artisanal blend) and added apples and kielbasa to dip.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="cheese fondue" polarity="neutral" from="18" to="31" />
+			
+            
+			<aspectTerm term="kielbasa" polarity="neutral" from="75" to="83" />
+			
+            
+			<aspectTerm term="apples" polarity="neutral" from="64" to="70" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="984">
+		
+        
+		<text>i've been back to nha trang literally a hundred times for the beef cubes - they're that good.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="beef cubes" polarity="positive" from="62" to="72" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2253">
+		
+        
+		<text>Try the green curry!!!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="green curry" polarity="positive" from="8" to="19" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2041">
+		
+        
+		<text>The best thing I tasted were the lambchops.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="lambchops" polarity="positive" from="33" to="42" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3443">
+		
+        
+		<text>service was efficient courteous.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="0" to="7" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="637">
+		
+        
+		<text>Warm, comfortable surroundings, nice appointments (witness the etched glass and brickwork separating the dining rooms).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="surroundings" polarity="positive" from="18" to="30" />
+			
+            
+			<aspectTerm term="dining rooms" polarity="neutral" from="105" to="117" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1457">
+		
+        
+		<text>My wife and I will usually only order one primi and one secondi and split them, as they tend to offer large portions.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="primi" polarity="positive" from="42" to="47" />
+			
+            
+			<aspectTerm term="secondi" polarity="positive" from="56" to="63" />
+			
+            
+			<aspectTerm term="portions" polarity="positive" from="108" to="116" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2779">
+		
+        
+		<text>My host asked for appetizers for the group and the waiter gave us not only what we ordered, but some other items that were not ordered.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="host" polarity="neutral" from="3" to="7" />
+			
+            
+			<aspectTerm term="appetizers" polarity="neutral" from="18" to="28" />
+			
+            
+			<aspectTerm term="waiter" polarity="neutral" from="51" to="57" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1487">
+		
+        
+		<text>The sauce on the pizza is sooo good with garlic and fresh tomatoes and they don't skimp.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="garlic" polarity="positive" from="41" to="47" />
+			
+            
+			<aspectTerm term="fresh tomatoes" polarity="positive" from="52" to="66" />
+			
+            
+			<aspectTerm term="sauce on the pizza" polarity="positive" from="4" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="667">
+		
+        
+		<text>Prices are in line.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Prices" polarity="neutral" from="0" to="6" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="951">
+		
+        
+		<text>One would think we'd get an apology or complimentary drinks - instead, we got a snobby waiter wouldn't even take our order for 15 minutes and gave us lip when we asked him to do so.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="waiter" polarity="negative" from="87" to="93" />
+			
+            
+			<aspectTerm term="drinks" polarity="neutral" from="53" to="59" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3456">
+		
+        
+		<text>The staff was knowledgeable and full of personality.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="staff" polarity="positive" from="4" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3650">
+		
+        
+		<text>When he finally did, he was unable to make a gin and tonic -- couldn't find tonic.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="gin and tonic" polarity="neutral" from="45" to="58" />
+			
+            
+			<aspectTerm term="tonic" polarity="neutral" from="76" to="81" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2278">
+		
+        
+		<text>The menu choices are similar but the taste lacked more flavor than it looked.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="taste" polarity="negative" from="37" to="42" />
+			
+            
+			<aspectTerm term="menu choices" polarity="neutral" from="4" to="16" />
+			
+            
+			<aspectTerm term="flavor" polarity="negative" from="55" to="61" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2059">
+		
+        
+		<text>and yes Dal Bukhara is so dam good and so are all the kebabs.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="kebabs" polarity="positive" from="54" to="60" />
+			
+            
+			<aspectTerm term="Dal Bukhara" polarity="positive" from="8" to="19" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2933">
+		
+        
+		<text>When we notified him that he didn't mention the specials, he didn't apologize but let us know that we made a very good decision regardless.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="specials" polarity="neutral" from="48" to="56" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2197">
+		
+        
+		<text>They need a kick out of it but until then the sushi is pretty good and the place is consistent.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sushi" polarity="positive" from="46" to="51" />
+			
+            
+			<aspectTerm term="place" polarity="positive" from="75" to="80" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1006">
+		
+        
+		<text>I've been to several places for Dim Sum and this has got to be the WORST.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Dim Sum" polarity="negative" from="32" to="39" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3513">
+		
+        
+		<text>The service was poor, restaurant poorly lit, staff not very attentive and I would have rather eaten at a Mcdonald's than this joint.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="negative" from="4" to="11" />
+			
+            
+			<aspectTerm term="staff" polarity="negative" from="45" to="50" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2797">
+		
+        
+		<text>it's the only place you can get yummy authentic japanese comfort food.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="japanese comfort food" polarity="positive" from="48" to="69" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="588">
+		
+        
+		<text>The service was excellent, the food was excellent, but the entire experience was very cool.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="4" to="11" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="31" to="35" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1616">
+		
+        
+		<text>We didn't even see a menu, as our waiter described both the specials and the main dishes.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="menu" polarity="neutral" from="21" to="25" />
+			
+            
+			<aspectTerm term="main dishes" polarity="neutral" from="77" to="88" />
+			
+            
+			<aspectTerm term="waiter" polarity="positive" from="34" to="40" />
+			
+            
+			<aspectTerm term="specials" polarity="neutral" from="60" to="68" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1714">
+		
+        
+		<text>I only tried a simple dish of spinach ravioli in a light oil and garlic sauce, but it actually faired better than most NYC Italian joints I've tried similar dishes at.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="spinach ravioli in a light oil and garlic sauce" polarity="positive" from="30" to="77" />
+			
+            
+			<aspectTerm term="dish" polarity="positive" from="22" to="26" />
+			
+            
+			<aspectTerm term="dishes" polarity="neutral" from="157" to="163" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2010">
+		
+        
+		<text>We had a girls' night dinner here for restaurant week.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dinner" polarity="neutral" from="22" to="28" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1355">
+		
+        
+		<text>Drinks got screwed up, she acted put upon.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Drinks" polarity="negative" from="0" to="6" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2284">
+		
+        
+		<text>The food is okay and the prices here are mediocre.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="neutral" from="4" to="8" />
+			
+            
+			<aspectTerm term="prices" polarity="neutral" from="25" to="31" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1114">
+		
+        
+		<text>From the moment you enter till the moment you walk out the friendly and helpful staff was was just Fantastic.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="staff" polarity="positive" from="80" to="85" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1338">
+		
+        
+		<text>Bottom line: B+ for the food, F for the service.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="24" to="28" />
+			
+            
+			<aspectTerm term="service" polarity="negative" from="40" to="47" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="703">
+		
+        
+		<text>The svc can be a bit rude at times, esp if you have big group, but overall the restaurant is a must!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="svc" polarity="negative" from="4" to="7" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="898">
+		
+        
+		<text>But the thing that my wife and I hated was it was so loud and it felt like 'bar' or 'pub'.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bar" polarity="negative" from="76" to="79" />
+			
+            
+			<aspectTerm term="pub" polarity="negative" from="85" to="88" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1321">
+		
+        
+		<text>Its an excellent place to relax and the food is one of the best in the city of New York.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="place" polarity="positive" from="17" to="22" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="40" to="44" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2576">
+		
+        
+		<text>By far the best salad I have had in a fast food restaurant.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="salad" polarity="positive" from="16" to="21" />
+			
+            
+			<aspectTerm term="fast food" polarity="neutral" from="38" to="47" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2127">
+		
+        
+		<text>Terrific menu full of unique rolls and special dishes.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="menu" polarity="positive" from="9" to="13" />
+			
+            
+			<aspectTerm term="rolls" polarity="positive" from="29" to="34" />
+			
+            
+			<aspectTerm term="dishes" polarity="positive" from="47" to="53" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1015">
+		
+        
+		<text>A cool place to hang with your friends for a couple of healthy drinks and desserts.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="place" polarity="positive" from="7" to="12" />
+			
+            
+			<aspectTerm term="drinks" polarity="positive" from="63" to="69" />
+			
+            
+			<aspectTerm term="desserts" polarity="positive" from="74" to="82" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3091">
+		
+        
+		<text>The puke green walls leave a lot to be desired, but the food is very good.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="56" to="60" />
+			
+            
+			<aspectTerm term="walls" polarity="negative" from="15" to="20" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3020">
+		
+        
+		<text>My goodness, everything from the fish to the rice to the seaweed was absolutely amazing.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="fish" polarity="positive" from="33" to="37" />
+			
+            
+			<aspectTerm term="rice" polarity="positive" from="45" to="49" />
+			
+            
+			<aspectTerm term="seaweed" polarity="positive" from="57" to="64" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3228">
+		
+        
+		<text>If you love seafood, you would love this place!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="seafood" polarity="positive" from="12" to="19" />
+			
+            
+			<aspectTerm term="place" polarity="positive" from="41" to="46" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3353">
+		
+        
+		<text>- the bread at the beginning is super tasty and makes you want more - the pizza is delicious and comes in personal sizes, however be warned that the Peter's Favourite pizza with prosciutto and baby arugula is actually a margarite pizza with cold prosciutto and baby arugula on top, like a salad.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bread" polarity="positive" from="6" to="11" />
+			
+            
+			<aspectTerm term="pizza" polarity="positive" from="74" to="79" />
+			
+            
+			<aspectTerm term="margarite pizza with cold prosciutto and baby arugula on top" polarity="neutral" from="220" to="280" />
+			
+            
+			<aspectTerm term="salad" polarity="neutral" from="289" to="294" />
+			
+            
+			<aspectTerm term="Peter's Favourite pizza with prosciutto and baby arugula" polarity="neutral" from="149" to="205" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3637">
+		
+        
+		<text>We parked on the block of Nina's the place looked nice, with people obviously enjoying their pizzas.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="place" polarity="positive" from="37" to="42" />
+			
+            
+			<aspectTerm term="pizzas" polarity="positive" from="93" to="99" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2433">
+		
+        
+		<text>There is also very limited seating and there can be a substantial wait in getting food at peak times.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="seating" polarity="negative" from="27" to="34" />
+			
+            
+			<aspectTerm term="food" polarity="neutral" from="82" to="86" />
+			
+            
+			<aspectTerm term="wait" polarity="negative" from="66" to="70" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2461">
+		
+        
+		<text>IT IS WHAT MODERN CUISINE IS ALL ABOUT.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="CUISINE" polarity="positive" from="18" to="25" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1345">
+		
+        
+		<text>Barbecued codfish was gorgeously moist - as if poached - yet the fabulous texture was let down by curiously bland seasoning - a spice rub might have overwhelmed, however herb mix or other sauce would have done much to enhance.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Barbecued codfish" polarity="positive" from="0" to="17" />
+			
+            
+			<aspectTerm term="seasoning" polarity="negative" from="114" to="123" />
+			
+            
+			<aspectTerm term="spice rub" polarity="negative" from="128" to="137" />
+			
+            
+			<aspectTerm term="herb mix" polarity="negative" from="170" to="178" />
+			
+            
+			<aspectTerm term="sauce" polarity="negative" from="188" to="193" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1033">
+		
+        
+		<text>Delivery is fast too.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Delivery" polarity="positive" from="0" to="8" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="620">
+		
+        
+		<text>The have over 100 different beers to offer their guest so that made my husband very happy and the food was delicious, if I must recommend a dish it must be the pumkin tortelini.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="beers" polarity="positive" from="28" to="33" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="98" to="102" />
+			
+            
+			<aspectTerm term="pumkin tortelini" polarity="positive" from="160" to="176" />
+			
+            
+			<aspectTerm term="dish" polarity="positive" from="140" to="144" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="983">
+		
+        
+		<text>both are very reasonably priced (around $8 for dinner and $5 for lunch), and are delicious and filling.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="priced" polarity="positive" from="25" to="31" />
+			
+            
+			<aspectTerm term="dinner" polarity="positive" from="47" to="53" />
+			
+            
+			<aspectTerm term="lunch" polarity="positive" from="65" to="70" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2692">
+		
+        
+		<text>The staff was very attentive, the ambience lovely, and the food superb.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="staff" polarity="positive" from="4" to="9" />
+			
+            
+			<aspectTerm term="ambience" polarity="positive" from="34" to="42" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="59" to="63" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2411">
+		
+        
+		<text>However, their popularity has yet to slow down, and I still find myself drawn to their ambiance and delectable reputation.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ambiance" polarity="positive" from="87" to="95" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2979">
+		
+        
+		<text>The food was actually awful.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="negative" from="4" to="8" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1730">
+		
+        
+		<text>Salads are a delicious way to begin the meal.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Salads" polarity="positive" from="0" to="6" />
+			
+            
+			<aspectTerm term="meal" polarity="positive" from="40" to="44" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2854">
+		
+        
+		<text>Scalina Fedeli reminded me why service is so integral to fine dining.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="31" to="38" />
+			
+            
+			<aspectTerm term="dining" polarity="positive" from="62" to="68" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3260">
+		
+        
+		<text>May, the owner always has a smile on her and will warmly greet you.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="owner" polarity="positive" from="9" to="14" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2033">
+		
+        
+		<text>If you love wine and cheese and delicious french fare, you'll love Artisanal!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wine" polarity="positive" from="12" to="16" />
+			
+            
+			<aspectTerm term="french fare" polarity="positive" from="42" to="53" />
+			
+            
+			<aspectTerm term="cheese" polarity="positive" from="21" to="27" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1747">
+		
+        
+		<text>Wait staff is blatantly unappreciative of your business but its the best pie on the UWS!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Wait staff" polarity="negative" from="0" to="10" />
+			
+            
+			<aspectTerm term="pie" polarity="positive" from="73" to="76" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2297">
+		
+        
+		<text>By far, the best pizza in Manhattan.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pizza" polarity="positive" from="17" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1623">
+		
+        
+		<text>The wine list is excellent.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wine list" polarity="positive" from="4" to="13" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1240">
+		
+        
+		<text>Apparently, the good cook works then.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="cook" polarity="positive" from="21" to="25" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2607">
+		
+        
+		<text>The sangria was pretty tasty and good on a hot muggy day.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sangria" polarity="positive" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2967">
+		
+        
+		<text>Good French restaurant in an area devoid of decent restaurants unless you're into eating 4 pound pastrami sandwiches at Katz' Deli, or Mexican food which is supplied by capable restaurants.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pastrami sandwiches" polarity="neutral" from="97" to="116" />
+			
+            
+			<aspectTerm term="Mexican food" polarity="neutral" from="135" to="147" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2455">
+		
+        
+		<text>The staff is very kind and well trained, they're fast, they are always prompt to jump behind the bar and fix drinks, they know details of every item in the menu and make excellent recommendations.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="staff" polarity="positive" from="4" to="9" />
+			
+            
+			<aspectTerm term="bar" polarity="neutral" from="97" to="100" />
+			
+            
+			<aspectTerm term="drinks" polarity="neutral" from="109" to="115" />
+			
+            
+			<aspectTerm term="menu" polarity="neutral" from="156" to="160" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="973">
+		
+        
+		<text>Ambiance and music funky, which I enjoy.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Ambiance" polarity="positive" from="0" to="8" />
+			
+            
+			<aspectTerm term="music" polarity="positive" from="13" to="18" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2833">
+		
+        
+		<text>I can't wait for summer, when they serve outside on their gigantic patio.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="patio" polarity="positive" from="67" to="72" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2037">
+		
+        
+		<text>This place has good potential, but needs a significant amount of work before we can justify spending that much money on indian food you can get everywhere else.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="money" polarity="negative" from="111" to="116" />
+			
+            
+			<aspectTerm term="indian food" polarity="neutral" from="120" to="131" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3202">
+		
+        
+		<text>We are very particular about sushi and were both please with every choice which included: ceviche mix (special), crab dumplings, assorted sashimi, sushi and rolls, two types of sake, and the banana tempura.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sushi" polarity="positive" from="29" to="34" />
+			
+            
+			<aspectTerm term="ceviche mix (special)" polarity="positive" from="90" to="111" />
+			
+            
+			<aspectTerm term="crab dumplings" polarity="positive" from="113" to="127" />
+			
+            
+			<aspectTerm term="assorted sashimi" polarity="positive" from="129" to="145" />
+			
+            
+			<aspectTerm term="sushi" polarity="positive" from="147" to="152" />
+			
+            
+			<aspectTerm term="rolls" polarity="positive" from="157" to="162" />
+			
+            
+			<aspectTerm term="sake" polarity="positive" from="177" to="181" />
+			
+            
+			<aspectTerm term="banana tempura" polarity="positive" from="191" to="205" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1104">
+		
+        
+		<text>I had their eggs benedict for brunch, which were the worst in my entire life, I tried removing the hollandaise sauce completely that was how failed it was.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="eggs benedict" polarity="negative" from="12" to="25" />
+			
+            
+			<aspectTerm term="hollandaise sauce" polarity="negative" from="99" to="116" />
+			
+            
+			<aspectTerm term="brunch" polarity="neutral" from="30" to="36" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2622">
+		
+        
+		<text>Great food, great prices, great service.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="6" to="10" />
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="18" to="24" />
+			
+            
+			<aspectTerm term="service" polarity="positive" from="32" to="39" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="729">
+		
+        
+		<text>The atmosphere isn't the greatest , but I suppose that's how they keep the prices down .</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="atmosphere" polarity="neutral" from="4" to="14" />
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="75" to="81" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2007">
+		
+        
+		<text>The flavors robust and subtle.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="flavors" polarity="positive" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2862">
+		
+        
+		<text>Besides having the table we had been promised given to other restaurant patrons twice before we were actually seated, we were served dishes we hadn't ordered three times, received one of our orders 20 minutes after the rest of the table had been served (and that order was undercooked), and charged $45 more than we should have been on our bill.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table" polarity="negative" from="19" to="24" />
+			
+            
+			<aspectTerm term="served" polarity="negative" from="126" to="132" />
+			
+            
+			<aspectTerm term="dishes" polarity="negative" from="133" to="139" />
+			
+            
+			<aspectTerm term="table" polarity="negative" from="231" to="236" />
+			
+            
+			<aspectTerm term="served" polarity="negative" from="246" to="252" />
+			
+            
+			<aspectTerm term="bill" polarity="negative" from="340" to="344" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3273">
+		
+        
+		<text>Not too crazy about their sake martini.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sake martini" polarity="negative" from="26" to="38" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3120">
+		
+        
+		<text>The food is good, I can't lie.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="4" to="8" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="789">
+		
+        
+		<text>The menu is nothing like the one on the website.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="menu" polarity="negative" from="4" to="8" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1539">
+		
+        
+		<text>We also ordered two hot dogs thinking they would be pretty good since there is a whole section on the menu devoted to them.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="hot dogs" polarity="neutral" from="20" to="28" />
+			
+            
+			<aspectTerm term="menu" polarity="neutral" from="102" to="106" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3243">
+		
+        
+		<text>Hopefully next time, I will save room for dessert.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dessert" polarity="neutral" from="42" to="49" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2349">
+		
+        
+		<text>I ate clams oreganta and spectacular salad with perfectly marinated cucumbers and tomatoes with lots of shrimp and basil.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="clams oreganta" polarity="positive" from="6" to="20" />
+			
+            
+			<aspectTerm term="salad with perfectly marinated cucumbers and tomatoes with lots of shrimp and basil" polarity="positive" from="37" to="120" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="368">
+		
+        
+		<text>The table next to us asked if he crushed the grapes himself when their long overdue bottle of wine finally arrived.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bottle of wine" polarity="neutral" from="84" to="98" />
+			
+            
+			<aspectTerm term="grapes" polarity="neutral" from="45" to="51" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3606">
+		
+        
+		<text>The pizza was really good.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pizza" polarity="positive" from="4" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="128">
+		
+        
+		<text>If you want some roast duck, pork or chicken on rice with ginger, try them out!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="roast duck" polarity="positive" from="17" to="27" />
+			
+            
+			<aspectTerm term="pork" polarity="positive" from="29" to="33" />
+			
+            
+			<aspectTerm term="chicken on rice with ginger" polarity="positive" from="37" to="64" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="705">
+		
+        
+		<text>Just because it's cheap does NOT mean the portions are small or the food is nasty, IT IS GREAT!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="portions" polarity="positive" from="42" to="50" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="68" to="72" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2121">
+		
+        
+		<text>Indoor was very cozy and cute.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Indoor" polarity="positive" from="0" to="6" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1935">
+		
+        
+		<text>Shockingly easy to throw a group dinner here: simple contract, deposit only to hold the date the entire 2nd fl mezz for our grp of 20.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="group dinner" polarity="neutral" from="27" to="39" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2251">
+		
+        
+		<text>I was very impressed by this low-key upper eastsider and their authentically thai cuisine!!!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="thai cuisine" polarity="positive" from="77" to="89" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3155">
+		
+        
+		<text>They are often crowded on the weekends but they are efficient and accurate with their service.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="86" to="93" />
+			
+            
+			<aspectTerm term="crowded" polarity="negative" from="15" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2146">
+		
+        
+		<text>The staff makes you feel at home, the food is great and the atmosphere is WONDERFUL!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="staff" polarity="positive" from="4" to="9" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="38" to="42" />
+			
+            
+			<aspectTerm term="atmosphere" polarity="positive" from="60" to="70" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2737">
+		
+        
+		<text>The service is excellent, the decor is great, and the food is delicious and comes in large portions.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="4" to="11" />
+			
+            
+			<aspectTerm term="decor" polarity="positive" from="30" to="35" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="54" to="58" />
+			
+            
+			<aspectTerm term="portions" polarity="positive" from="91" to="99" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2804">
+		
+        
+		<text>Deep Fried Skewers are good and still rare to find in NYC.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Deep Fried Skewers" polarity="positive" from="0" to="18" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1535">
+		
+        
+		<text>They might be all business at the counter when you give your order, but their food says I love you.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="78" to="82" />
+			
+            
+			<aspectTerm term="counter" polarity="negative" from="34" to="41" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1130">
+		
+        
+		<text>If you'd like to have a nice light meal with an asian accent, Long Tan is a good place on the slope.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="meal" polarity="positive" from="35" to="39" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1313">
+		
+        
+		<text>I ate here a week ago and found most dishes average at best and too expensive.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dishes" polarity="negative" from="37" to="43" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="444">
+		
+        
+		<text>Veal Parmigana - Better than Patsy's!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Veal Parmigana" polarity="positive" from="0" to="14" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1886">
+		
+        
+		<text>The service was ok.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="neutral" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="347">
+		
+        
+		<text>Also, don't plan on asking for your favorite roll, if it's not on the menu, you can't have it.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="roll" polarity="negative" from="45" to="49" />
+			
+            
+			<aspectTerm term="menu" polarity="negative" from="70" to="74" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2896">
+		
+        
+		<text>When going out for a nice dinner, I like a nice ambiance as well as very good food.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dinner" polarity="positive" from="26" to="32" />
+			
+            
+			<aspectTerm term="ambiance" polarity="positive" from="48" to="56" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="78" to="82" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="912">
+		
+        
+		<text>Wine list selection is good and wine-by-the-glass was generously filled to the top.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Wine list selection" polarity="positive" from="0" to="19" />
+			
+            
+			<aspectTerm term="wine-by-the-glass" polarity="positive" from="32" to="49" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1328">
+		
+        
+		<text>Also, the hostess called me today to thank us for coming and mentioned how she hoped that my girlfriend enjoyed her birthday - unexpected, but a truly above and beyond thing to do...</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="hostess" polarity="positive" from="10" to="17" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2715">
+		
+        
+		<text>The steak is good, the fish is good and the sushi was surprisingly great.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="steak" polarity="positive" from="4" to="9" />
+			
+            
+			<aspectTerm term="fish" polarity="positive" from="23" to="27" />
+			
+            
+			<aspectTerm term="sushi" polarity="positive" from="44" to="49" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1609">
+		
+        
+		<text>Service was quick.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Service" polarity="positive" from="0" to="7" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2747">
+		
+        
+		<text>Their tuna tartar appetizer is to die for.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="tuna tartar appetizer" polarity="positive" from="6" to="27" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3003">
+		
+        
+		<text>The fish is fresh and each piece is sliced to perfection and seasoned by the sushi chef (usually with a little fresh wasabi and soy sauce but also sometimes with some sea salt).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="fish" polarity="positive" from="4" to="8" />
+			
+            
+			<aspectTerm term="sushi chef" polarity="positive" from="77" to="87" />
+			
+            
+			<aspectTerm term="wasabi" polarity="positive" from="117" to="123" />
+			
+            
+			<aspectTerm term="soy sauce" polarity="positive" from="128" to="137" />
+			
+            
+			<aspectTerm term="sea salt" polarity="positive" from="167" to="175" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2539">
+		
+        
+		<text>The bar has various selections and the mixed drink special is a catcher! 2 for 1's.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bar" polarity="positive" from="4" to="7" />
+			
+            
+			<aspectTerm term="mixed drink special" polarity="positive" from="39" to="58" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1211">
+		
+        
+		<text>While they keep the capex to a minimum, they do put some cash into the bagels, because they among the best in the city.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="capex" polarity="positive" from="20" to="25" />
+			
+            
+			<aspectTerm term="bagels" polarity="neutral" from="71" to="77" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="966">
+		
+        
+		<text>The prices cannot be beat for the quality, quantity, freshness and taste.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="4" to="10" />
+			
+            
+			<aspectTerm term="quality" polarity="positive" from="34" to="41" />
+			
+            
+			<aspectTerm term="quantity" polarity="positive" from="43" to="51" />
+			
+            
+			<aspectTerm term="freshness" polarity="positive" from="53" to="62" />
+			
+            
+			<aspectTerm term="taste" polarity="positive" from="67" to="72" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="179">
+		
+        
+		<text>Service was prompt, friendly and great.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Service" polarity="positive" from="0" to="7" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1607">
+		
+        
+		<text>The service is a bit slow, but harkens back to my years growing up in Napoli, Italy where things are not rushed and when you sit down for dinner the table is yours all night.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="negative" from="4" to="11" />
+			
+            
+			<aspectTerm term="dinner" polarity="neutral" from="138" to="144" />
+			
+            
+			<aspectTerm term="table" polarity="positive" from="149" to="154" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="915">
+		
+        
+		<text>The buffet had a nice selection.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="buffet" polarity="positive" from="4" to="10" />
+			
+            
+			<aspectTerm term="selection" polarity="positive" from="22" to="31" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="673">
+		
+        
+		<text>At the end you're left with a mild broth with noodles that you can slurp out of a cup.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="broth with noodles" polarity="positive" from="35" to="53" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="271">
+		
+        
+		<text>These innovators of french indian fusion do a great job of making dishes as interesting as possible while still being accessible.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="french indian fusion" polarity="positive" from="20" to="40" />
+			
+            
+			<aspectTerm term="dishes" polarity="positive" from="66" to="72" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3698">
+		
+        
+		<text>The menu has lots of options: I hope to go back to try those potato pancakes.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="menu" polarity="positive" from="4" to="8" />
+			
+            
+			<aspectTerm term="potato pancakes" polarity="positive" from="61" to="76" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3335">
+		
+        
+		<text>the food was undercooked-the sauce watery, and the vegetables raw.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="negative" from="4" to="8" />
+			
+            
+			<aspectTerm term="vegetables" polarity="negative" from="51" to="61" />
+			
+            
+			<aspectTerm term="sauce" polarity="negative" from="29" to="34" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1874">
+		
+        
+		<text>The entree was bland and small, dessert was not inspired.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="entree" polarity="negative" from="4" to="10" />
+			
+            
+			<aspectTerm term="dessert" polarity="negative" from="32" to="39" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2435">
+		
+        
+		<text>I really recommend the very simple Unda (Egg) rolls.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Unda (Egg) rolls" polarity="positive" from="35" to="51" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="770">
+		
+        
+		<text>We were told that the wait was about twenty minutes and there would be no problem for our 8:00 pm curtain call.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wait" polarity="neutral" from="22" to="26" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2572">
+		
+        
+		<text>Salads were fantastic.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Salads" polarity="positive" from="0" to="6" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1625">
+		
+        
+		<text>The only thing the waiters don't do for you is wipe your chin when you leave.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="waiters" polarity="positive" from="19" to="26" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2984">
+		
+        
+		<text>Wouldn't recommend it for dinner!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dinner" polarity="negative" from="26" to="32" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1604">
+		
+        
+		<text>I've been to Naples 45 for dinner twice.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dinner" polarity="neutral" from="27" to="33" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1074">
+		
+        
+		<text>I grew up eating Dosa and have yet to find a place in NY to satisfy my taste buds.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Dosa" polarity="neutral" from="17" to="21" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2492">
+		
+        
+		<text>The chicken and steak were seasoned and cooked to perfection, and the lamb sandwhich is great for heartier appetites.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="chicken" polarity="positive" from="4" to="11" />
+			
+            
+			<aspectTerm term="steak" polarity="positive" from="16" to="21" />
+			
+            
+			<aspectTerm term="lamb sandwhich" polarity="positive" from="70" to="84" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1494">
+		
+        
+		<text>The takeout menu says to keep an eye out for an expanded menu offering more italian dishes, I can't wait!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="takeout menu" polarity="positive" from="4" to="16" />
+			
+            
+			<aspectTerm term="menu" polarity="positive" from="57" to="61" />
+			
+            
+			<aspectTerm term="italian dishes" polarity="positive" from="76" to="90" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1672">
+		
+        
+		<text>The food is awesome - definitely try the striped bass.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="4" to="8" />
+			
+            
+			<aspectTerm term="striped bass" polarity="positive" from="41" to="53" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="954">
+		
+        
+		<text>After passing by this restaurant for sometime I finally decided to go in and have dinner.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dinner" polarity="neutral" from="82" to="88" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="776">
+		
+        
+		<text>The food was great.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="4" to="8" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1540">
+		
+        
+		<text>They showed up 15 minutes after the tuna melt.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="tuna" polarity="positive" from="36" to="40" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1729">
+		
+        
+		<text>Pizza here is consistently good.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Pizza" polarity="positive" from="0" to="5" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2697">
+		
+        
+		<text>The quail was fantastic and unique and the pastas were full of flavor.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="quail" polarity="positive" from="4" to="9" />
+			
+            
+			<aspectTerm term="pastas" polarity="positive" from="43" to="49" />
+			
+            
+			<aspectTerm term="flavor" polarity="positive" from="63" to="69" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="991">
+		
+        
+		<text>For the location, the prices are very reasonable.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="22" to="28" />
+			
+            
+			<aspectTerm term="location" polarity="neutral" from="8" to="16" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2217">
+		
+        
+		<text>I would definitely recommend SEA if you like thai cuisine!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="thai cuisine" polarity="positive" from="45" to="57" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1276">
+		
+        
+		<text>A great way to make some money is to buy a case of snapple from Costco and sell it right outside for only $2.50.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="case of snapple" polarity="neutral" from="43" to="58" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="784">
+		
+        
+		<text>If you are in a big group, this place is perfect because it recommends sharing - they have lazy susans on most tables - even families can feel comfortable here.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="lazy susans" polarity="positive" from="91" to="102" />
+			
+            
+			<aspectTerm term="tables" polarity="positive" from="111" to="117" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="771">
+		
+        
+		<text>For the next hour and a half we stood in the crowded lobby area of this touristy restaurant listening to all types of explanations of why we were not being seated.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="lobby area" polarity="negative" from="53" to="63" />
+			
+            
+			<aspectTerm term="seated" polarity="negative" from="156" to="162" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3328">
+		
+        
+		<text>Its not curry in a slurry crap, and regular run of the mill food.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="curry" polarity="neutral" from="8" to="13" />
+			
+            
+			<aspectTerm term="food" polarity="neutral" from="60" to="64" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2160">
+		
+        
+		<text>They have a huge selection of different cream cheeses and all of their salads are great.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="cream cheeses" polarity="positive" from="40" to="53" />
+			
+            
+			<aspectTerm term="salads" polarity="positive" from="71" to="77" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="34">
+		
+        
+		<text>We were still sitting at the bar while we drank the sangria, but facing away from the bar when we turned back around, the $2 was gone the people next to us said the bartender took it.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sangria" polarity="neutral" from="52" to="59" />
+			
+            
+			<aspectTerm term="bar" polarity="neutral" from="29" to="32" />
+			
+            
+			<aspectTerm term="bar" polarity="neutral" from="86" to="89" />
+			
+            
+			<aspectTerm term="bartender" polarity="negative" from="165" to="174" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1949">
+		
+        
+		<text>If it's just a quick martini at the bar (which I recommend Jeffery's) or a mind blowing Roast Chicken, go to Village!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="martini" polarity="neutral" from="21" to="28" />
+			
+            
+			<aspectTerm term="bar" polarity="neutral" from="36" to="39" />
+			
+            
+			<aspectTerm term="Roast Chicken" polarity="positive" from="88" to="101" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="427">
+		
+        
+		<text>The food's as good as ever.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="4" to="8" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="335">
+		
+        
+		<text>The best part of the experience was knowing that the manager (a bubbly, friendly young woman with a great smile) truly cared about how we were doing.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="manager" polarity="positive" from="53" to="60" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1940">
+		
+        
+		<text>Super friendly and knowledgeable staff, fabulous bistro fare and a wonderful jazz brunch with great live jazz (the chilaquiles were awesome!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="staff" polarity="positive" from="33" to="38" />
+			
+            
+			<aspectTerm term="bistro fare" polarity="positive" from="49" to="60" />
+			
+            
+			<aspectTerm term="chilaquiles" polarity="positive" from="115" to="126" />
+			
+            
+			<aspectTerm term="jazz brunch" polarity="positive" from="77" to="88" />
+			
+            
+			<aspectTerm term="live jazz" polarity="positive" from="100" to="109" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3041">
+		
+        
+		<text>We've only eaten in the restaurant once, but we have ordered many times for dinner.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dinner" polarity="neutral" from="76" to="82" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1596">
+		
+        
+		<text>Our son loves pizza and we have a certified Neapolitan pizzeria in our home city (Seattle), we liked this nearly as much - and the differences were more about personal preference than any reflection on either restaurant.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="pizza" polarity="positive" from="14" to="19" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3178">
+		
+        
+		<text>We thought that this place is using too much of MSG cooking in the foods.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="foods" polarity="negative" from="67" to="72" />
+			
+            
+			<aspectTerm term="MSG cooking" polarity="negative" from="48" to="59" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3019">
+		
+        
+		<text>My husband and I have been there a couple of times and each time we sat at the sushi bar (chef Yoshi) and ordered everything ala carte.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="sushi bar" polarity="neutral" from="79" to="88" />
+			
+            
+			<aspectTerm term="chef" polarity="neutral" from="90" to="94" />
+			
+            
+			<aspectTerm term="ala carte" polarity="neutral" from="125" to="134" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2946">
+		
+        
+		<text>Solid wine list, knowledgeable staff, friendly owners and an adventurous, ever-changing menu keep us coming back.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wine list" polarity="positive" from="6" to="15" />
+			
+            
+			<aspectTerm term="staff" polarity="positive" from="31" to="36" />
+			
+            
+			<aspectTerm term="owners" polarity="positive" from="47" to="53" />
+			
+            
+			<aspectTerm term="menu" polarity="positive" from="88" to="92" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1139">
+		
+        
+		<text>I had never had Edamame pureed before but I thought it was innovative and tasty (could've used a bit more salt).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Edamame pureed" polarity="positive" from="16" to="30" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="98">
+		
+        
+		<text>Ballato's is consistently delicious authentic italian food.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="italian food" polarity="positive" from="46" to="58" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="714">
+		
+        
+		<text>Very affordable and excellent ambient!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="ambient" polarity="positive" from="30" to="37" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3366">
+		
+        
+		<text>The food is amazing, rich pastas and fresh doughy pizza.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="4" to="8" />
+			
+            
+			<aspectTerm term="pastas" polarity="positive" from="26" to="32" />
+			
+            
+			<aspectTerm term="pizza" polarity="positive" from="50" to="55" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3420">
+		
+        
+		<text>While this isn't classical restaurant fare, the chef has given new life to an old cuisine with some really innovative and tasty dishes that are genuinely Indian without being heavy or same old restaurant burn-outs.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="chef" polarity="positive" from="48" to="52" />
+			
+            
+			<aspectTerm term="dishes" polarity="positive" from="128" to="134" />
+			
+            
+			<aspectTerm term="cuisine" polarity="neutral" from="82" to="89" />
+			
+            
+			<aspectTerm term="Indian" polarity="positive" from="154" to="160" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="136">
+		
+        
+		<text>The takeout is great too since they give high quality tupperware as well.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="takeout" polarity="positive" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2898">
+		
+        
+		<text>The main course had an average portion, and was decent overall.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="main course" polarity="positive" from="4" to="15" />
+			
+            
+			<aspectTerm term="portion" polarity="neutral" from="31" to="38" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1110">
+		
+        
+		<text>And Kruno, the beverage manager is the best bartender I have yet to come across.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bartender" polarity="positive" from="44" to="53" />
+			
+            
+			<aspectTerm term="beverage manager" polarity="positive" from="15" to="31" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1109">
+		
+        
+		<text>The garlic mashed potatoes are hands down the best in the city!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="garlic mashed potatoes" polarity="positive" from="4" to="26" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2523">
+		
+        
+		<text>Well, their deliveries take for ever and the food is usually cold.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="deliveries" polarity="negative" from="12" to="22" />
+			
+            
+			<aspectTerm term="food" polarity="negative" from="45" to="49" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="162">
+		
+        
+		<text>Went on a double date with friend and his girlfriend for a few drinks and appetizers.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="drinks" polarity="neutral" from="63" to="69" />
+			
+            
+			<aspectTerm term="appetizers" polarity="neutral" from="74" to="84" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2895">
+		
+        
+		<text>I would highly recommend this place to anyone who is looking for a fine Indian dining experience that is definitely a value for your dollar.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Indian dining experience" polarity="positive" from="72" to="96" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="676">
+		
+        
+		<text>The flavors are very fresh and pretty inobtrusive, nothing flashy.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="flavors" polarity="positive" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3317">
+		
+        
+		<text>Food was good and the view of the new york city skiline was terrific even on a foggy rainy day like that of when I went.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Food" polarity="positive" from="0" to="4" />
+			
+            
+			<aspectTerm term="view" polarity="positive" from="22" to="26" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="511">
+		
+        
+		<text>Moules were excellent, lobster ravioli was VERY salty!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Moules" polarity="positive" from="0" to="6" />
+			
+            
+			<aspectTerm term="lobster ravioli" polarity="negative" from="23" to="38" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1884">
+		
+        
+		<text>The menu was impressive with selections ranging from a burger, to steak, to escargot.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="menu" polarity="positive" from="4" to="8" />
+			
+            
+			<aspectTerm term="burger" polarity="neutral" from="55" to="61" />
+			
+            
+			<aspectTerm term="steak" polarity="neutral" from="66" to="71" />
+			
+            
+			<aspectTerm term="escargot" polarity="neutral" from="76" to="84" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="247">
+		
+        
+		<text>Lived in Shanghai most of my life and thought the food was comparable to the flagship Green Bo restaurant there.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="50" to="54" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1663">
+		
+        
+		<text>Went there with my wife and we had to wait for a table even though you could see there many that were empty with not reservation sigh on them.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="reservation sigh" polarity="neutral" from="117" to="133" />
+			
+            
+			<aspectTerm term="table" polarity="negative" from="49" to="54" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3590">
+		
+        
+		<text>great food, lt's of it, more then one person can eat!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="6" to="10" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="278">
+		
+        
+		<text>I am not sure if I would call the food here Indian as it is a fusion of what seems to be French with an Indian or exotic touch.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="neutral" from="34" to="38" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2840">
+		
+        
+		<text>Terrible, terrible management - deserves to be shut-down.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="management" polarity="negative" from="19" to="29" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1665">
+		
+        
+		<text>Drinks way over priced.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Drinks" polarity="negative" from="0" to="6" />
+			
+            
+			<aspectTerm term="priced" polarity="negative" from="16" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="985">
+		
+        
+		<text>also make sure you pay attention to the music being piped in - quite a weird selection.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="music" polarity="neutral" from="40" to="45" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3241">
+		
+        
+		<text>But the main hit was the whole grilled fish.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="whole grilled fish" polarity="positive" from="25" to="43" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1383">
+		
+        
+		<text>I also ordered for delivery and the restaurant forgot half the order.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="delivery" polarity="negative" from="19" to="27" />
+			
+            
+			<aspectTerm term="order" polarity="negative" from="63" to="68" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1065">
+		
+        
+		<text>Nothing fancy but really good food with pretty reasonable price.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="30" to="34" />
+			
+            
+			<aspectTerm term="price" polarity="positive" from="58" to="63" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2961">
+		
+        
+		<text>Fresh, authentic, french cuisine in substantial portions.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="french cuisine" polarity="positive" from="18" to="32" />
+			
+            
+			<aspectTerm term="portions" polarity="positive" from="48" to="56" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="600">
+		
+        
+		<text>It is nearly impossible to get a table, so if you ever have the chance to go here for dinner, DO NOT pass it up.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table" polarity="negative" from="33" to="38" />
+			
+            
+			<aspectTerm term="dinner" polarity="positive" from="86" to="92" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1792">
+		
+        
+		<text>The staff ignored my friends and I the entire time we were there.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="staff" polarity="negative" from="4" to="9" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1028">
+		
+        
+		<text>What generous portions!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="portions" polarity="positive" from="14" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="204">
+		
+        
+		<text>Though you will undoubtedly be seated at a table with what seems like barely enough room (no matter what the size of your party), the warm atmosphere is worth the cramped quarters- you'll have fun and forgot about the tight spot you're in.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table" polarity="negative" from="43" to="48" />
+			
+            
+			<aspectTerm term="atmosphere" polarity="positive" from="139" to="149" />
+			
+            
+			<aspectTerm term="room" polarity="negative" from="84" to="88" />
+			
+            
+			<aspectTerm term="spot" polarity="negative" from="224" to="228" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2077">
+		
+        
+		<text>very good breads as well.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="breads" polarity="positive" from="10" to="16" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="828">
+		
+        
+		<text>Even though I made the reservation at 3pm for the same night through Dinnerbroker, we were seated at a table with one of the best view!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table" polarity="positive" from="103" to="108" />
+			
+            
+			<aspectTerm term="reservation" polarity="positive" from="23" to="34" />
+			
+            
+			<aspectTerm term="seated" polarity="positive" from="91" to="97" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="580">
+		
+        
+		<text>We concluded with tiramisu chocolate cake, both were delicious.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="tiramisu chocolate cake" polarity="positive" from="18" to="41" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="564">
+		
+        
+		<text>We were told that they were booked solid and no other table was available.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table" polarity="negative" from="54" to="59" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="649">
+		
+        
+		<text>When my husband and go there, we spend $60.00 (have LOBSTER TAILS need I say more) I can't say any more, it a place you'll never forget If you never go, you'll miss A Meal of your life time</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="place" polarity="positive" from="110" to="115" />
+			
+            
+			<aspectTerm term="Meal" polarity="positive" from="167" to="171" />
+			
+            
+			<aspectTerm term="LOBSTER TAILS" polarity="positive" from="52" to="65" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2620">
+		
+        
+		<text>The service was a bit slow, but they were very friendly.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="negative" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1088">
+		
+        
+		<text>The dosas are skimpy, unattractive and drip with grease, and personally I'd drink popcorn topping before I'd eat another one of these.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dosas" polarity="negative" from="4" to="9" />
+			
+            
+			<aspectTerm term="popcorn topping" polarity="neutral" from="82" to="97" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1011">
+		
+        
+		<text>We actually left hungry and went across the street to Wo Hop at 15 Mott street for some good chinese food.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="chinese food" polarity="positive" from="93" to="105" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="970">
+		
+        
+		<text>Grilled whole fish wonderful, great spicing.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="fish" polarity="positive" from="14" to="18" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="246">
+		
+        
+		<text>Yeah Shanghai is also great but not quite as good -- they use the same amount of salt but without sweetness to balance out.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="salt" polarity="negative" from="81" to="85" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1097">
+		
+        
+		<text>I recommend this spot to anyone who enjoys  fine cuisine at reasonable prices.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="cuisine" polarity="positive" from="49" to="56" />
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="71" to="77" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="556">
+		
+        
+		<text>I am amazed by the poor reviews- I find this place to be standout Italian in an area flooded with Italian- great prices, great atmosphere, good service and a wonderful wine list.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="113" to="119" />
+			
+            
+			<aspectTerm term="atmosphere" polarity="positive" from="127" to="137" />
+			
+            
+			<aspectTerm term="service" polarity="positive" from="144" to="151" />
+			
+            
+			<aspectTerm term="wine list" polarity="positive" from="168" to="177" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1959">
+		
+        
+		<text>We did have to wait at the bar for approx.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bar" polarity="neutral" from="27" to="30" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="813">
+		
+        
+		<text>All the appetizers and salads were fabulous, the steak was mouth watering and the pasta was delicious!!!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="appetizers" polarity="positive" from="8" to="18" />
+			
+            
+			<aspectTerm term="salads" polarity="positive" from="23" to="29" />
+			
+            
+			<aspectTerm term="steak" polarity="positive" from="49" to="54" />
+			
+            
+			<aspectTerm term="pasta" polarity="positive" from="82" to="87" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3327">
+		
+        
+		<text>The food at this place is 'gourmet' Indian cuisine.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="neutral" from="4" to="8" />
+			
+            
+			<aspectTerm term="'gourmet' Indian cuisine" polarity="neutral" from="26" to="50" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="418">
+		
+        
+		<text>The food arrived 20 minutes after I called, cold and soggy.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="negative" from="4" to="8" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="132">
+		
+        
+		<text>They have it all -- great price, food, and service.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="price" polarity="positive" from="26" to="31" />
+			
+            
+			<aspectTerm term="food" polarity="positive" from="33" to="37" />
+			
+            
+			<aspectTerm term="service" polarity="positive" from="43" to="50" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="925">
+		
+        
+		<text>The service was attentive.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="service" polarity="positive" from="4" to="11" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2334">
+		
+        
+		<text>Although be warned their dinner menu to sit and take out prices are different.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="neutral" from="57" to="63" />
+			
+            
+			<aspectTerm term="dinner menu to sit" polarity="neutral" from="25" to="43" />
+			
+            
+			<aspectTerm term="take out" polarity="neutral" from="48" to="56" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="524">
+		
+        
+		<text>LOVE the atmosphere - felt like I was in Paris.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="atmosphere" polarity="positive" from="9" to="19" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3557">
+		
+        
+		<text>head and shoulders above its neighbors on east 6 st, taj mahal is also very comparable, in food quality, to the much overpraised (and under deserving) baluchi's.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food quality" polarity="positive" from="91" to="103" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="97">
+		
+        
+		<text>The wine list is also really nice.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wine list" polarity="positive" from="4" to="13" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="211">
+		
+        
+		<text>Service and food is what any one would expect when spending that type of money.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="Service" polarity="neutral" from="0" to="7" />
+			
+            
+			<aspectTerm term="food" polarity="neutral" from="12" to="16" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1722">
+		
+        
+		<text>The wait staff is pleasant, fun, and for the most part gorgeous (in the wonderful aesthetic beautification way, not in that she's-way-cuter-than-me-that-b@#$* way).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="wait staff" polarity="positive" from="4" to="14" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1799">
+		
+        
+		<text>Every waitress and customer who passed by me bumped into my chair.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="waitress" polarity="neutral" from="6" to="14" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3188">
+		
+        
+		<text>Went there for an office lunch.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="office lunch" polarity="neutral" from="18" to="30" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1331">
+		
+        
+		<text>Why make a reservation if you aren't going to keep it?</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="reservation" polarity="negative" from="11" to="22" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3167">
+		
+        
+		<text>Their bagels are fine, but they are a little overcooked, and not really a 'special' bagel experience.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="bagel" polarity="neutral" from="84" to="89" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3227">
+		
+        
+		<text>IT is the best deal in town for a Monday night dinner at a fine restaurant.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="dinner" polarity="positive" from="47" to="53" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2577">
+		
+        
+		<text>fine dining restaurant quality.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="quality" polarity="positive" from="23" to="30" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="3703">
+		
+        
+		<text>They used shredded cheese on top!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="shredded cheese" polarity="neutral" from="10" to="25" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="736">
+		
+        
+		<text>This place is a great stop for great food.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="food" polarity="positive" from="37" to="41" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1024">
+		
+        
+		<text>If you're looking for a place to sit down, have a drink and conversations with friends, go to sweet-n-tart and order yourself a hong-kong styled milk and tea with tapioca pearls (hot).</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="drink" polarity="neutral" from="50" to="55" />
+			
+            
+			<aspectTerm term="hong-kong styled milk" polarity="positive" from="128" to="149" />
+			
+            
+			<aspectTerm term="tea with tapioca pearls (hot)" polarity="positive" from="154" to="183" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1197">
+		
+        
+		<text>Had we been stalling I could understand where they were coming from, but we had been there less than an hour and they hadn't even brought us a check yet!</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="check" polarity="negative" from="143" to="148" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="2279">
+		
+        
+		<text>Overall, I'm still impressed that the place even exists and the prices are quite decent but then again, its Chinatown.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="prices" polarity="positive" from="64" to="70" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="1973">
+		
+        
+		<text>The overall price tag was very very expensive, something I did expect.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="price tag" polarity="negative" from="12" to="21" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	<sentence id="282">
+		
+        
+		<text>One thing I liked about this place is that I never felt rushed or pressured to give up my table ot incoming guests.</text>
+		
+        
+		<aspectTerms>
+			
+            
+			<aspectTerm term="table" polarity="neutral" from="90" to="95" />
+			
+        
+		</aspectTerms>
+		
+        
+	</sentence>
+	
+    
+	</sentences>

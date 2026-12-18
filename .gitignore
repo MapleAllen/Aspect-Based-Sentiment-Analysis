@@ -1,0 +1,61 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.python-version
+
+# Local environment & secrets
+.env
+.env.*
+!.env.example
+.secret
+credentials.json
+
+# IDEs & editors
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*~
+*.bak
+
+# Notebooks & test caches
+.ipynb_checkpoints/
+*.ipynb
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Outputs, logs, and checkpoints
+logs/
+outputs/
+results/
+runs/
+checkpoints/
+fine_tuned_model/
+visualizations/
+*.log
+*.sqlite3
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.model
+*.torchsave
+
+# Generated interim augmentation artifacts & external SegBot weights
+data/interim/
+segbot_tool/

@@ -1,0 +1,52 @@
+# Dataset presets for ABSA experiments.
+# All paths are resolved relative to the repository root.
+
+datasets:
+  semeval14_laptop:
+    mode: term
+    train_files:
+      - data/processed/semeval14/laptop/Laptop_Train_v2_train_0.xml
+    augmented_train_files:
+      - data/processed/semeval14/laptop/train_by_deepseek_atsa_v2.xml
+    val_files:
+      - data/processed/semeval14/laptop/Laptop_Train_v2_val_0.xml
+    test_files:
+      - data/raw/semeval14/laptop/Laptops_Test_Gold.xml
+
+  semeval14_restaurant_atsa:
+    mode: term
+    train_files:
+      - data/processed/semeval14/restaurant/Restaurants_Train_v2_train_0.xml
+    augmented_train_files:
+      - data/processed/semeval14/restaurant/train_by_deepseek_atsa_v2.xml
+    val_files:
+      - data/processed/semeval14/restaurant/Restaurants_Train_v2_val_0.xml
+    test_files:
+      - data/raw/semeval14/restaurant/Restaurants_Test_Gold.xml
+
+  semeval14_restaurant_acsa:
+    mode: category
+    train_files:
+      - data/raw/semeval14/restaurant/Restaurants_Train_v2.xml
+    primary_train_file_for_val_split: data/raw/semeval14/restaurant/Restaurants_Train_v2.xml
+    val_files: []
+    test_files:
+      - data/raw/semeval14/restaurant/Restaurants_Test_Gold.xml
+
+  mams_atsa:
+    mode: term
+    train_files:
+      - data/raw/mams/atsa/train.xml
+    val_files:
+      - data/raw/mams/atsa/val.xml
+    test_files:
+      - data/raw/mams/atsa/test.xml
+
+  mams_acsa:
+    mode: category
+    train_files:
+      - data/raw/mams/acsa/train.xml
+    val_files:
+      - data/raw/mams/acsa/val.xml
+    test_files:
+      - data/raw/mams/acsa/test.xml

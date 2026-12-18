@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "absa-electra"
+version = "0.2.0"
+description = "Aspect-Based Sentiment Analysis (ATSA & ACSA) with ELECTRA, BiRNN, Interactive Attention, and LLM Data Augmentation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate>=0.30",
+    "datasets>=2.18",
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.3",
+    "torch>=2.0",
+    "transformers>=4.40",
+]
+
+[project.optional-dependencies]
+aug = [
+    "lxml>=5.0",
+    "openai>=1.30",
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+]
+viz = [
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+]
+edu = [
+    "nltk>=3.8",
+    "tqdm>=4.66",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+all = [
+    "absa-electra[aug,viz,edu,dev]",
+]
+
+[project.scripts]
+absa-preprocess = "absa_electra.cli.preprocess:main"
+absa-augment = "absa_electra.cli.augment:main"
+absa-train = "absa_electra.cli.train:main"
+absa-visualize = "absa_electra.cli.visualize:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
