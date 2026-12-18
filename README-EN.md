@@ -61,9 +61,11 @@ Pretrained backbone placeholders for comparison experiments live under [model/](
 
 ## Installation
 
-Install the core package in editable mode with Python 3.10 or newer:
+Clone the repository and install the core package in editable mode with Python 3.10 or newer:
 
 ```bash
+git clone https://github.com/MapleAllen/aspect-based-sentiment-analysis.git
+cd aspect-based-sentiment-analysis
 pip install -e .
 ```
 
@@ -137,7 +139,7 @@ absa-train \
 	--seed 42
 ```
 
-Pass `--include-augmented` to include the augmented XML files listed in `configs/datasets.yaml`, or pass `--search-seed --target-acc 0.82` to run multi-seed search. All commands are also exposed under the single `absa` entrypoint (for example `absa train ...` or `PYTHONPATH=src python3 -m absa.cli train ...`).
+Pass `--backbone` to switch pretrained encoders (for example `bert-base-uncased`, `roberta-base`, `microsoft/deberta-v3-base`, `distilbert-base-uncased`, `albert-base-v2`, or `xlnet-base-cased`). Pass `--include-augmented` to include the augmented XML files listed in `configs/datasets.yaml`, or pass `--search-seed --target-acc 0.82` to run multi-seed search. All commands are also exposed under the single `absa` entrypoint (for example `absa train ...` or `PYTHONPATH=src python3 -m absa.cli train ...`).
 
 ## Visualize attention weights
 

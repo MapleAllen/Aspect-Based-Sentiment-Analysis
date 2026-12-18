@@ -61,9 +61,11 @@ aspect-based-sentiment-analysis/
 
 ## 安装环境
 
-项目需要 Python 3.10 或更高版本。安装核心包：
+项目需要 Python 3.10 或更高版本。克隆仓库并安装核心包：
 
 ```bash
+git clone https://github.com/MapleAllen/aspect-based-sentiment-analysis.git
+cd aspect-based-sentiment-analysis
 pip install -e .
 ```
 
@@ -139,6 +141,7 @@ absa-train \
 
 常用参数说明：
 - `--config`：加载指定模型实验配置（如 `electra_baseline.yaml`、`electra_bilstm.yaml`、`electra_bigru.yaml`）。
+- `--backbone`：切换预训练编码器（如 `bert-base-uncased`、`roberta-base`、`microsoft/deberta-v3-base`、`distilbert-base-uncased`、`albert-base-v2`、`xlnet-base-cased`）。
 - `--include-augmented`：将 `configs/datasets.yaml` 中的增强训练文件并入训练集。
 - `--search-seed --target-acc 0.82`：自动遍历随机种子，直到达到目标准确率或最大尝试次数。
 

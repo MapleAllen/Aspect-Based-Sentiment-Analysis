@@ -37,6 +37,9 @@ all = [
     "aspect-based-sentiment-analysis[aug,viz,dev]",
 ]
 
+[project.urls]
+Repository = "https://github.com/MapleAllen/aspect-based-sentiment-analysis"
+
 [project.scripts]
 absa = "absa.cli:main"
 absa-preprocess = "absa.cli:preprocess_main"
