@@ -12,9 +12,17 @@ The project implements Aspect-Based Sentiment Analysis for both Aspect Term Sent
 
 ![EDIAN overview](docs/assets/edian_overview.png)
 
+The **AI redraw** below was added on December 19, 2026. It shows the four stages of the hand-drawn original from top to bottom.
+
+![AI redraw of EDIAN showing ELECTRA encoding, Bi-LSTM context encoding, dual-interactive attention, and sentiment classification](docs/assets/edian_overview_ai.png)
+
 - **Backbone selection (ELECTRA)**: Unlike BERT MLM, which supervises only masked positions, ELECTRA Replaced Token Detection provides dense token-level supervision across the entire sequence.
 
 ![BERT vs ELECTRA pretraining](docs/assets/backbone_electra.png)
+
+The **AI redraw** below was added on December 19, 2026. It uses the same example sentence as the hand-drawn original, “The food is good.”
+
+![AI redraw comparing BERT predicting the masked word “food” with ELECTRA detecting “dish” as its replacement](docs/assets/backbone_electra_ai.png)
 
 - **Sequential context encoding (Bi-LSTM)**: A 2-layer bidirectional LSTM refines encoder token representations to capture local phrase order, negation (such as `not good`), and aspect-adjacent modifiers.
 

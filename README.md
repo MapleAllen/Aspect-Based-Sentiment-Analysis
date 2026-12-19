@@ -12,9 +12,17 @@
 
 ![EDIAN 总架构图](docs/assets/edian_overview.png)
 
+下图为 2026 年 12 月 19 日补充的 **AI 重制图**，将上方手绘原图中的四个阶段从上到下排列。
+
+![EDIAN 架构 AI 重制图，从 ELECTRA 编码、Bi-LSTM 上下文编码、双向交互注意力到情感分类](docs/assets/edian_overview_ai.png)
+
 - **编码器选型（ELECTRA）**：相比 BERT 仅对被遮蔽的 15% token 提供监督，ELECTRA 的 Replaced Token Detection 在全部输入 token 上提供稠密梯度，更适合对局部情感词敏感的 ATSA 任务。
 
 ![BERT 与 ELECTRA 预训练对比](docs/assets/backbone_electra.png)
+
+下图为 2026 年 12 月 19 日补充的 **AI 重制图**，沿用上方手绘原图中的例句 “The food is good”。
+
+![预训练对比 AI 重制图，BERT 预测被遮蔽的 food，ELECTRA 识别出替换了 food 的 dish](docs/assets/backbone_electra_ai.png)
 
 - **双向序列上下文编码（Bi-LSTM）**：在预训练编码器之后接入两层 Bi-LSTM，捕捉局部词序、否定修饰（如 `not good`）和邻近上下文依赖。
 
