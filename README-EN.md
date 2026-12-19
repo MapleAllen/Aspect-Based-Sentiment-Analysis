@@ -2,7 +2,9 @@
 
 [中文](README.md) | English
 
-Aspect-Based Sentiment Analysis (ATSA and ACSA) using pretrained Transformer encoders (ELECTRA, BERT, RoBERTa, DeBERTa, and others), bidirectional RNNs, interactive attention, and LLM data augmentation.
+This repository contains my Final Year Project in Computer Science with Artificial Intelligence at the Faculty of Science and Engineering, University of Nottingham Ningbo China (UNNC), supervised by Chin Poo Lee.
+
+The project implements Aspect-Based Sentiment Analysis for both Aspect Term Sentiment Analysis (ATSA) and Aspect Category Sentiment Analysis (ACSA), combining pretrained Transformer encoders (ELECTRA, BERT, RoBERTa, DeBERTa, and others), bidirectional RNNs, interactive attention, and LLM data augmentation.
 
 ## Repository layout
 

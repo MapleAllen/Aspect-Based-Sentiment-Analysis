@@ -2,7 +2,9 @@
 
 中文 | [English](README-EN.md)
 
-基于预训练 Transformer 编码器（ELECTRA、BERT、RoBERTa、DeBERTa 等）、双向 RNN、交互注意力机制与大语言模型数据增强的方面级情感分析项目，支持方面词情感分析（ATSA）与方面类别情感分析（ACSA）。
+本项目为宁波诺丁汉大学理工学院（Faculty of Science and Engineering, University of Nottingham Ningbo China）计算机科学与人工智能（Computer Science with Artificial Intelligence）专业本科毕业设计，指导教师为 Chin Poo Lee。
+
+项目面向方面级情感分析任务，支持方面词情感分析（ATSA）与方面类别情感分析（ACSA），涵盖预训练 Transformer 编码器（ELECTRA、BERT、RoBERTa、DeBERTa 等）、双向 RNN、交互注意力机制与大语言模型数据增强。
 
 ## 仓库结构
 
