@@ -2,7 +2,7 @@
 
 中文 | [English](README-EN.md)
 
-本项目为宁波诺丁汉大学理工学院（Faculty of Science and Engineering, University of Nottingham Ningbo China）计算机科学与人工智能（Computer Science with Artificial Intelligence）专业本科毕业设计（课题题目：*Sentiment Analysis with Deep Learning*），指导教师为 Dr. Chin Poo Lee。
+本项目为本人于宁波诺丁汉大学理工学院计算机科学与人工智能专业完成的本科毕业设计（课题名称：*Sentiment Analysis with Deep Learning*），指导教师为 Dr. Chin Poo LEE
 
 项目面向方面级情感分析任务，支持方面词情感分析（ATSA）与方面类别情感分析（ACSA），提出基于无句法解析器架构的 **EDIAN**（ELECTRA-based Dual-Interactive Attention Network）与受控离线数据增强协议 **MGPR**（Metadata-Guided Polarity Rewriting），同时支持切换多种预训练编码器与交互注意力可视化。
 

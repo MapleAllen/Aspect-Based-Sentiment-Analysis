@@ -2,7 +2,7 @@
 
 [中文](README.md) | English
 
-This repository contains my Final Year Project (*Sentiment Analysis with Deep Learning*) in Computer Science with Artificial Intelligence at the Faculty of Science and Engineering, University of Nottingham Ningbo China (UNNC), supervised by Dr. Chin Poo Lee.
+This repository presents my undergraduate Final Year Project (*Sentiment Analysis with Deep Learning*) completed in Computer Science with Artificial Intelligence at the Faculty of Science and Engineering, University of Nottingham Ningbo China, supervised by Dr. Chin Poo LEE.
 
 The project implements Aspect-Based Sentiment Analysis for both Aspect Term Sentiment Analysis (ATSA) and Aspect Category Sentiment Analysis (ACSA). It proposes **EDIAN** (ELECTRA-based Dual-Interactive Attention Network), a parser-free architecture for target-conditioned sentiment modeling, together with **MGPR** (Metadata-Guided Polarity Rewriting), a controlled offline LLM data augmentation pipeline.
 
