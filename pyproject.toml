@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aspect-based-sentiment-analysis"
-version = "0.2.0"
+version = "1.0.0"
 description = "Aspect-Based Sentiment Analysis (ATSA & ACSA) with pretrained Transformer encoders, BiRNN, Interactive Attention, and LLM Data Augmentation"
 readme = "README.md"
 requires-python = ">=3.10"
