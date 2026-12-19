@@ -6,6 +6,8 @@
 
 项目面向方面级情感分析任务，支持方面词情感分析（ATSA）与方面类别情感分析（ACSA），提出基于无句法解析器架构的 **EDIAN**（ELECTRA-based Dual-Interactive Attention Network）与受控离线数据增强协议 **MGPR**（Metadata-Guided Polarity Rewriting），同时支持切换多种预训练编码器与交互注意力可视化。
 
+回顾来看，早期实现的方法较为朴素，设计上主要面向基准测试指标，仓库的工程结构也不够规范。此次重构，为完善代码规范，更为纪念本人大学过往。
+
 ## 方法概览
 
 ### 1. 模型架构：EDIAN（ELECTRA-based Dual-Interactive Attention Network）

@@ -6,6 +6,8 @@ This repository presents my undergraduate Final Year Project (*Sentiment Analysi
 
 The project implements Aspect-Based Sentiment Analysis for both Aspect Term Sentiment Analysis (ATSA) and Aspect Category Sentiment Analysis (ACSA). It proposes **EDIAN** (ELECTRA-based Dual-Interactive Attention Network), a parser-free architecture for target-conditioned sentiment modeling, together with **MGPR** (Metadata-Guided Polarity Rewriting), a controlled offline LLM data augmentation pipeline.
 
+In retrospect, the original methodology was rudimentary and optimized primarily for benchmark scores. The repository also lacked a standard structure. I refactored the repository to address these issues and to preserve a record of my undergraduate years.
+
 ## Method overview
 
 ### 1. Model architecture: EDIAN
