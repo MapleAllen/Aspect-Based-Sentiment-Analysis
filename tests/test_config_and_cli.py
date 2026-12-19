@@ -57,6 +57,14 @@ class TestConfigCliAndHygiene(unittest.TestCase):
         self.assertTrue((self.root / "model" / "README.md").is_file())
         for backbone in ("albert", "bert", "deberta", "distilbert", "electra", "roberta", "xlnet"):
             self.assertTrue((self.root / "model" / backbone / ".gitkeep").is_file())
+        for asset in (
+            "backbone_electra.png",
+            "bilstm_encoder.png",
+            "edian_overview.png",
+            "interactive_attention.png",
+            "mgpr_pipeline.png",
+        ):
+            self.assertTrue((self.root / "docs" / "assets" / asset).is_file())
 
         self.assertEqual(_model_slug(ModelConfig(architecture="baseline", backbone="bert-base-uncased")), "bert_baseline")
         self.assertEqual(_model_slug(ModelConfig(architecture="baseline", backbone="roberta-base")), "roberta_baseline")

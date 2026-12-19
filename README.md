@@ -2,9 +2,64 @@
 
 中文 | [English](README-EN.md)
 
-本项目为宁波诺丁汉大学理工学院（Faculty of Science and Engineering, University of Nottingham Ningbo China）计算机科学与人工智能（Computer Science with Artificial Intelligence）专业本科毕业设计，指导教师为 Chin Poo Lee。
+本项目为宁波诺丁汉大学理工学院（Faculty of Science and Engineering, University of Nottingham Ningbo China）计算机科学与人工智能（Computer Science with Artificial Intelligence）专业本科毕业设计（课题题目：*Sentiment Analysis with Deep Learning*），指导教师为 Dr. Chin Poo Lee。
 
-项目面向方面级情感分析任务，支持方面词情感分析（ATSA）与方面类别情感分析（ACSA），涵盖预训练 Transformer 编码器（ELECTRA、BERT、RoBERTa、DeBERTa 等）、双向 RNN、交互注意力机制与大语言模型数据增强。
+项目面向方面级情感分析任务，支持方面词情感分析（ATSA）与方面类别情感分析（ACSA），提出基于无句法解析器架构的 **EDIAN**（ELECTRA-based Dual-Interactive Attention Network）与受控离线数据增强协议 **MGPR**（Metadata-Guided Polarity Rewriting），同时支持切换多种预训练编码器与交互注意力可视化。
+
+## 方法概览
+
+### 1. 模型架构：EDIAN（ELECTRA-based Dual-Interactive Attention Network）
+
+![EDIAN 总架构图](docs/assets/edian_overview.png)
+
+- **编码器选型（ELECTRA）**：相比 BERT 仅对被遮蔽的 15% token 提供监督，ELECTRA 的 Replaced Token Detection 在全部输入 token 上提供稠密梯度，更适合对局部情感词敏感的 ATSA 任务。
+
+![BERT 与 ELECTRA 预训练对比](docs/assets/backbone_electra.png)
+
+- **双向序列上下文编码（Bi-LSTM）**：在预训练编码器之后接入两层 Bi-LSTM，捕捉局部词序、否定修饰（如 `not good`）和邻近上下文依赖。
+
+![Bi-LSTM 序列上下文编码](docs/assets/bilstm_encoder.png)
+
+- **双向交互注意力机制（Dual-Interactive Attention）**：利用 `token_type_ids` 分离上下文掩码 $M_c$ 与方面掩码 $M_a$，执行 Aspect-to-Context 与 Context-to-Aspect 双向注意力，再经 LayerNorm + Tanh 融合并与 `[CLS]` 特征拼接分类。
+
+![双向交互注意力机制](docs/assets/interactive_attention.png)
+
+### 2. 数据增强：MGPR（Metadata-Guided Polarity Rewriting）
+
+MGPR 是面向低资源 ATSA 场景的离线受控重写流程：利用大模型（如 DeepSeek-V3.2）在保持方面词与情感极性不变的前提下生成伴随样本，并通过校验门（清洗、防拷贝、长度检查、span 恢复与一致性校验）及缓存/重试/回退机制保证质量，仅合并进固定训练集，验证集与测试集保持不变。
+
+![MGPR 数据增强流程](docs/assets/mgpr_pipeline.png)
+
+## 基准实验结果（SemEval-2014）
+
+### 数据集划分（MGPR 增强前后）
+
+| 数据集 | 原始训练集 | MGPR 增强后训练集 | 验证集 | 测试集 |
+| :--- | :---: | :---: | :---: | :---: |
+| SemEval-2014 Laptop (`SE14-Lap`) | 1,842 | 3,684 | 471 | 638 |
+| SemEval-2014 Restaurant (`SE14-Res`) | 2,862 | 5,724 | 740 | 1,120 |
+
+### 与现有 ATSA 模型对比
+
+| 模型 | Laptop Acc (%) | Laptop Macro-F1 (%) | Restaurant Acc (%) | Restaurant Macro-F1 (%) |
+| :--- | :---: | :---: | :---: | :---: |
+| KGAN-BERT [3] | 82.66 | 78.98 | 87.15 | 82.05 |
+| HGNN-BERT [4] | 81.60 | 79.50 | 87.00 | 82.20 |
+| GCNet [5] | 80.79 | 77.61 | 87.08 | 81.35 |
+| FusionNet [6] | 81.80 | 78.63 | 87.26 | 83.08 |
+| CABiLSTM-BERT [7] | 77.91 | 73.04 | 83.75 | 75.87 |
+| MambaForGCN [8] | 81.80 | 78.59 | 86.68 | 80.86 |
+| EIHBAt-ELECTRA [9] | 76.92 | 76.41 | 84.22 | 82.83 |
+| **EDIAN + MGPR (Ours)** | **83.70** | **79.95** | **88.93** | **83.59** |
+
+### 消融实验（EDIAN 与 MGPR）
+
+| 实验配置 | Laptop Acc (%) | Laptop Macro-F1 (%) | Restaurant Acc (%) | Restaurant Macro-F1 (%) |
+| :--- | :---: | :---: | :---: | :---: |
+| ELECTRA-base | 80.41 | 76.98 | 85.80 | 77.78 |
+| EDIAN | 82.92 | 79.69 | 87.50 | 81.03 |
+| ELECTRA + MGPR | 81.19 | 77.21 | 87.95 | 81.88 |
+| **EDIAN + MGPR** | **83.70** | **79.95** | **88.93** | **83.59** |
 
 ## 仓库结构
 
@@ -21,6 +76,8 @@ aspect-based-sentiment-analysis/
 ├── data/
 │   ├── raw/                                 # 原始 SemEval14 与 MAMS XML 数据
 │   └── processed/                           # 清洗、切分与 LLM 增强后的 XML 数据
+├── docs/
+│   └── assets/                              # README 架构图与流程图静态资源
 ├── model/                                   # 对比实验预训练编码器占位目录（权重不入 Git）
 │   ├── README.md
 │   ├── albert/
@@ -57,7 +114,7 @@ aspect-based-sentiment-analysis/
 | ELECTRA Baseline | `configs/experiments/electra_baseline.yaml` | `outputs/checkpoints/electra_baseline/` | ELECTRA 序列分类基线 |
 | ELECTRA + BiLSTM | `configs/experiments/electra_bilstm.yaml` | `outputs/checkpoints/electra_bilstm/` | ELECTRA 拼接双向 LSTM 全局平均池化 |
 | ELECTRA + BiGRU | `configs/experiments/electra_bigru.yaml` | `outputs/checkpoints/electra_bigru/` | ELECTRA 拼接双向 GRU 全局平均池化 |
-| ELECTRA + BiLSTM + Interactive Attention | `configs/experiments/electra_interactive_attention.yaml` | `outputs/checkpoints/electra_interactive_attention/` | 双向交互注意力主模型，支持注意力可视化 |
+| EDIAN (ELECTRA + BiLSTM + Interactive Attention) | `configs/experiments/electra_interactive_attention.yaml` | `outputs/checkpoints/electra_interactive_attention/` | 双向交互注意力主模型，支持注意力可视化 |
 
 对比过的预训练编码器占位目录位于 [model/](model/README.md)（包含 `bert`、`electra`、`roberta`、`deberta`、`distilbert`、`albert`、`xlnet`）。
 
@@ -147,7 +204,7 @@ absa-train \
 - `--include-augmented`：将 `configs/datasets.yaml` 中的增强训练文件并入训练集。
 - `--search-seed --target-acc 0.82`：自动遍历随机种子，直到达到目标准确率或最大尝试次数。
 
-所有入口也可以通过统一主命令调用，例如 `absa train ...` 或 `PYTHONPATH=src python3 -m absa.cli train ...`。
+所有入口也可以通过统一主命令调用，例如 `absa train ...` 或 `PYTHONPATH=src python3 -m absa.cli train ...`。默认训练超参数为 `batch_size=16`、`lr=2e-5`、`max_length=128`、2 层 Bi-LSTM（`hidden_size=256`、`dropout=0.2`）、AdamW 与早停策略。
 
 ## 注意力权重可视化
 
@@ -168,3 +225,15 @@ absa-visualize \
 ```bash
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
+
+## 参考文献
+
+1. M. Pontiki et al., "SemEval-2014 Task 4: Aspect Based Sentiment Analysis," *SemEval 2014*, pp. 27–35, 2014.
+2. K. Clark, M.-T. Luong, Q. V. Le, and C. D. Manning, "ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators," *ICLR*, 2020.
+3. Q. Zhong et al., "Knowledge Graph Augmented Network Towards Multiview Representation Learning for Aspect-Based Sentiment Analysis," *IEEE TKDE*, vol. 35, no. 10, pp. 10098–10111, 2023.
+4. H. Zhao, C. Cui, and C. Wu, "Hybrid Graph Neural Network-Based Aspect-Level Sentiment Classification," *Electronics*, vol. 13, no. 16, p. 3263, 2024.
+5. T. Zhou, Y. Shen, and Y. Li, "GCNet: Global-and-Context Collaborative Learning for Aspect-Based Sentiment Analysis," *LREC-COLING*, pp. 7570–7580, 2024.
+6. M. Li, Y. Lei, and W. Zhou, "Fusion Network for Aspect-Level Sentiment Classification Based on Graph Neural Networks," *Applied Sciences*, vol. 14, no. 17, p. 7524, 2024.
+7. B. He, R. Zhao, and D. Tang, "CABiLSTM-BERT: Aspect-Based Sentiment Analysis Model Based on Deep Implicit Feature Extraction," *Knowledge-Based Systems*, vol. 309, 2025.
+8. A. Lawan et al., "Enhancing Long-Range Dependency with State Space Model and Kolmogorov-Arnold Networks for Aspect-Based Sentiment Analysis," *COLING*, pp. 2176–2186, 2025.
+9. A. Ghanee Nezhad, K. Jahanbin, and A. Razzaghi Yamchi, "EIHBiAt: ELECTRA Pre-training Network Hybrid of BiLSTM, the Attention Layer to Aspect-Based Sentiment Analysis," *IEEE Access*, vol. 13, pp. 88342–88370, 2025.
